@@ -1,1 +1,284 @@
-LyoqCiAqIENsaWVudCBoYWxmIG9mIGBkc2gtY29zdC1nYXVnZWA6IHRoZSBsaXZlIHNwZW5kIGxpbmUgdW5kZXIgdGhlIGNvbXBvc2VyLgogKgogKiBFdmVyeSBmaWd1cmUgY29tZXMgZnJvbSBhIEhvc3QtY29tcHV0ZWQgcHJvamVjdGlvbiwgc28gdGhlIGJyb3dzZXIgbmV2ZXIKICogZm9sZHMgc2Vzc2lvbiBldmVudHMgaXRzZWxmLiBgY29zdE1ldGVyYCBjYXJyaWVzIGV4YWN0LCBhbHJlYWR5LXByaWNlZCBzcGVuZAogKiBmcm9tIHByb3ZpZGVyLXJlcG9ydGVkIHVzYWdlOyBgY29udGV4dFByZXNzdXJlYCBjYXJyaWVzIHdoYXQgdGhlIG5leHQKICogcmVxdWVzdCdzIHByb21wdCB3aWxsIGNvc3QuIFRoZWlyIHByb2R1Y3QgaXMgdGhlIGVzdGltYXRlLCBhbmQgaXQgaXMKICogcmVuZGVyZWQgYXMgYW4gZXN0aW1hdGUgKGDiiYhgKSB3aGlsZSB0aGUgZXhhY3QgZmlndXJlcyBrZWVwIGZvdXIgZGVjaW1hbHMuCiAqLwoKd2luZG93Ll9fTW9kdWxlTG9hZGVyX18ubG9hZCh7CiAgaWQ6ICdkc2gtY29zdC1nYXVnZScsCiAgZmFjdG9yeShyZXF1aXJlKSB7CiAgICBjb25zdCBSZWFjdCA9IHJlcXVpcmUoJ3JlYWN0JykKICAgIGNvbnN0IGggPSBSZWFjdC5jcmVhdGVFbGVtZW50CgogICAgY29uc3QgTlMgPSAnZHNoLWNvc3QtZ2F1Z2UnCgogICAgY29uc3QgemggPSB7CiAgICAgIGFyaWE6ICfpop3luqboirHotLknLAogICAgICBlc3RpbWF0ZTogJ+S4i+asoScsCiAgICAgIHR1cm46ICfmnKzova4nLAogICAgICBzZXNzaW9uOiAn5Lya6K+dJywKICAgICAgdW5rbm93bjogJ+KAlCcsCiAgICAgIHRpcEVzdGltYXRlOiAn5LiL5LiA5qyh6K+35rGC6aKE6K6hIHt2YWx1ZX0nLAogICAgICB0aXBTZXNzaW9uOiAn5pys5Lya6K+d5bey6IqxIHt2YWx1ZX0nLAogICAgICB0aXBUdXJuOiAn5pys6L2u5bey6IqxIHt2YWx1ZX0nLAogICAgICB0aXBMYXN0OiAn5LiK5qyh6K+35rGCIHt2YWx1ZX0nLAogICAgICB0aXBSZXF1ZXN0czogJ+W3suWujOaIkCB7Y291bnR9IOasoeaooeWei+ivt+axgicsCiAgICAgIHRpcFRva2VuczogJ+S8muivnSB0b2tlbiDCtyDovpPlhaUge21pc3N9IMK3IOe8k+WtmCB7aGl0fSDCtyDovpPlh7oge291dH0nLAogICAgICB0aXBCYXNpczogJ+S8sOeul+aMieWunua1i+e8k+WtmOWRveS4rSB7cGVyY2VudH0lJywKICAgICAgdGlwQmFzaXNOb25lOiAn5Lyw566X5oyJ5YWo5pyq5ZG95Lit6K6h77yI5LiK6ZmQ77yJJywKICAgICAgdGlwSW5mbGlnaHQ6ICfmnKzmrKHor7fmsYLov5vooYzkuK3vvIzlrozmiJDlkI7orqHlhaUnLAogICAgICBwZWFrOiAn6auY5bOw5pe25q61JywKICAgICAgdmFsbGV5OiAn6Zey5pe25pe25q61JywKICAgICAgdGlwUGVuZGluZzogJ+WujOaIkOS4gOasoeaooeWei+ivt+axguWQjuW8gOWni+S8sOeulycsCiAgICB9CgogICAgY29uc3QgZW4gPSB7CiAgICAgIGFyaWE6ICdDcmVkaXQgc3BlbmQnLAogICAgICBlc3RpbWF0ZTogJ05leHQnLAogICAgICB0dXJuOiAnVHVybicsCiAgICAgIHNlc3Npb246ICdTZXNzaW9uJywKICAgICAgdW5rbm93bjogJ+KAlCcsCiAgICAgIHRpcEVzdGltYXRlOiAnTmV4dCByZXF1ZXN0OiBhYm91dCB7dmFsdWV9JywKICAgICAgdGlwU2Vzc2lvbjogJ1RoaXMgc2Vzc2lvbjoge3ZhbHVlfScsCiAgICAgIHRpcFR1cm46ICdUaGlzIHR1cm46IHt2YWx1ZX0nLAogICAgICB0aXBMYXN0OiAnTGFzdCByZXF1ZXN0OiB7dmFsdWV9JywKICAgICAgdGlwUmVxdWVzdHM6ICd7Y291bnR9IG1vZGVsIHJlcXVlc3RzIGNvbXBsZXRlZCcsCiAgICAgIHRpcFRva2VuczogJ3Nlc3Npb24gdG9rZW5zIMK3IGluIHttaXNzfSDCtyBjYWNoZSB7aGl0fSDCtyBvdXQge291dH0nLAogICAgICB0aXBCYXNpczogJ0VzdGltYXRlZCB3aXRoIGEge3BlcmNlbnR9JSBjYWNoZSBoaXQgcmF0ZScsCiAgICAgIHRpcEJhc2lzTm9uZTogJ0VzdGltYXRlZCBhcyBhbGwgY2FjaGUgbWlzc2VzICh1cHBlciBib3VuZCknLAogICAgICB0aXBJbmZsaWdodDogJ0EgcmVxdWVzdCBpcyBpbiBmbGlnaHQ7IGJpbGxlZCB3aGVuIGl0IGxhbmRzJywKICAgICAgcGVhazogJ1BlYWsgaG91cnMnLAogICAgICB2YWxsZXk6ICdPZmYtcGVhaycsCiAgICAgIHRpcFBlbmRpbmc6ICdFc3RpbWF0ZWQgYWZ0ZXIgdGhlIGZpcnN0IGNvbXBsZXRlZCByZXF1ZXN0JywKICAgIH0KCiAgICBjb25zdCBDU1MgPSBgCi5EY20tcm9vdHtkaXNwbGF5OmlubGluZS1mbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtnYXA6NnB4O2ZsZXg6bm9uZTtjb2xvcjp2YXIoLS1kc3ctYWxpYXMtbGFiZWwtdGVydGlhcnkpOwogZm9udC1mYW1pbHk6aW5oZXJpdDtmb250LXNpemU6dmFyKC0tZHNoLWNvbnRlbnQtZm9udC1zaXplLXNlY29uZGFyeSwxM3B4KTsKIGxpbmUtaGVpZ2h0OmNhbGMoMjBweCArIHZhcigtLWRzaC1jb250ZW50LWZvbnQtZGVsdGEtc2Vjb25kYXJ5LDBweCkpOwogZm9udC12YXJpYW50LW51bWVyaWM6dGFidWxhci1udW1zO3doaXRlLXNwYWNlOm5vd3JhcDtjdXJzb3I6aGVscH0KLkRjbS1pdGVte2Rpc3BsYXk6aW5saW5lLWZsZXg7YWxpZ24taXRlbXM6Y2VudGVyfQouRGNtLWtleXttYXJnaW4tcmlnaHQ6NHB4fQouRGNtLXZhbHVle2NvbG9yOnZhcigtLWRzdy1hbGlhcy1sYWJlbC1wcmltYXJ5KTtmb250LXdlaWdodDo1MDB9Ci5EY20tc2Vwe2NvbG9yOnZhcigtLWRzdy1hbGlhcy1sYWJlbC1kaW1tZWQsdmFyKC0tZHN3LWFsaWFzLWxhYmVsLXRlcnRpYXJ5KSl9CkBtZWRpYSAoaG92ZXI6aG92ZXIpey5EY20tcm9vdDpob3Zlcntjb2xvcjp2YXIoLS1kc3ctYWxpYXMtbGFiZWwtc2Vjb25kYXJ5KX19CmAKCiAgICAvKioKICAgICAqIEdyb3VwIHRoZSBpbnRlZ2VyIHBhcnQgd2l0aCB0aG91c2FuZHMgc2VwYXJhdG9ycy4KICAgICAqIEBwYXJhbSB0ZXh0IC0gcGxhaW4gZGVjaW1hbCBkaWdpdHMuCiAgICAgKiBAcmV0dXJucyB0aGUgZ3JvdXBlZCB0ZXh0LgogICAgICovCiAgICBmdW5jdGlvbiBncm91cCh0ZXh0KSB7CiAgICAgIHJldHVybiB0ZXh0LnJlcGxhY2UoL1xCKD89KFxkezN9KSsoPyFcZCkpL2csICcsJykKICAgIH0KCiAgICAvKioKICAgICAqIEZvcm1hdCBleGFjdCBzcGVuZC4gVGhlIHdpZHRoIHN0YXlzIHN0YWJsZSBmcm9tIHplcm8gdXB3YXJkcywgc28gdGhlCiAgICAgKiBjZW50ZXJlZCBkb2NrIGRvZXMgbm90IHJlZmxvdyB3aGVuIHRoZSBmaXJzdCByZXF1ZXN0IGxhbmRzLgogICAgICogQHBhcmFtIHZhbHVlIC0gc3BlbmQgaW4gQ05ZLgogICAgICogQHBhcmFtIGN1cnJlbmN5IC0gY3VycmVuY3kgc3ltYm9sLgogICAgICogQHJldHVybnMgdGhlIGFtb3VudCwgb3IgbnVsbCBmb3IgYSBtaXNzaW5nIGZpZ3VyZS4KICAgICAqLwogICAgZnVuY3Rpb24gc3BlbnRNb25leSh2YWx1ZSwgY3VycmVuY3kpIHsKICAgICAgaWYgKHR5cGVvZiB2YWx1ZSAhPT0gJ251bWJlcicgfHwgIU51bWJlci5pc0Zpbml0ZSh2YWx1ZSkgfHwgdmFsdWUgPCAwKSByZXR1cm4gbnVsbAogICAgICBpZiAodmFsdWUgPCAxKSByZXR1cm4gY3VycmVuY3kgKyB2YWx1ZS50b0ZpeGVkKDQpCiAgICAgIGNvbnN0IFt3aG9sZSwgZnJhY3Rpb25dID0gdmFsdWUudG9GaXhlZCgyKS5zcGxpdCgnLicpCiAgICAgIHJldHVybiBjdXJyZW5jeSArIGdyb3VwKHdob2xlKSArICcuJyArIGZyYWN0aW9uCiAgICB9CgogICAgLyoqCiAgICAgKiBGb3JtYXQgYW4gZXN0aW1hdGU6IGDiiYhgIHBsdXMgdHdvIHNpZ25pZmljYW50IGRpZ2l0cywgc28gYSBndWVzcyBuZXZlcgogICAgICogd2VhcnMgdGhlIHByZWNpc2lvbiBvZiB0aGUgZXhhY3QgZmlndXJlcyBiZXNpZGUgaXQuCiAgICAgKiBAcGFyYW0gdmFsdWUgLSBlc3RpbWF0ZWQgc3BlbmQgaW4gQ05ZLgogICAgICogQHBhcmFtIGN1cnJlbmN5IC0gY3VycmVuY3kgc3ltYm9sLgogICAgICogQHJldHVybnMgdGhlIGVzdGltYXRlZCBhbW91bnQsIG9yIG51bGwgd2hlbiB0aGVyZSBpcyBub3RoaW5nIHRvIHByaWNlLgogICAgICovCiAgICBmdW5jdGlvbiBlc3RpbWF0ZU1vbmV5KHZhbHVlLCBjdXJyZW5jeSkgewogICAgICBpZiAodHlwZW9mIHZhbHVlICE9PSAnbnVtYmVyJyB8fCAhTnVtYmVyLmlzRmluaXRlKHZhbHVlKSB8fCB2YWx1ZSA8PSAwKSByZXR1cm4gbnVsbAogICAgICBjb25zdCBkaWdpdHMgPSB2YWx1ZSA+PSAwLjEgPyAyIDogdmFsdWUgPj0gMC4wMSA/IDMgOiA0CiAgICAgIGNvbnN0IHJvdW5kZWQgPSBOdW1iZXIodmFsdWUudG9GaXhlZChkaWdpdHMpKQogICAgICBpZiAocm91bmRlZCA9PT0gMCkgcmV0dXJuICfiiYg8JyArIGN1cnJlbmN5ICsgJzAuMDAwMScKICAgICAgcmV0dXJuICfiiYgnICsgY3VycmVuY3kgKyByb3VuZGVkLnRvRml4ZWQoZGlnaXRzKQogICAgfQoKICAgIC8qKgogICAgICogQ29tcGFjdCB0b2tlbiBjb3VudCBmb3IgdGhlIHRvb2x0aXAuCiAgICAgKiBAcGFyYW0gdmFsdWUgLSB0b2tlbiBjb3VudC4KICAgICAqIEByZXR1cm5zIGEgc2hvcnQgZmlndXJlIHN1Y2ggYXMgMTIuM0suCiAgICAgKi8KICAgIGZ1bmN0aW9uIHRva2Vucyh2YWx1ZSkgewogICAgICBjb25zdCBuID0gdHlwZW9mIHZhbHVlID09PSAnbnVtYmVyJyAmJiBOdW1iZXIuaXNGaW5pdGUodmFsdWUpID8gdmFsdWUgOiAwCiAgICAgIGlmIChuIDwgMTAwMCkgcmV0dXJuIFN0cmluZyhuKQogICAgICBpZiAobiA8IDFlNikgcmV0dXJuIChNYXRoLnJvdW5kKG4gLyAxMDApIC8gMTApLnRvRml4ZWQoMSkgKyAnSycKICAgICAgcmV0dXJuIChNYXRoLnJvdW5kKG4gLyAxZTUpIC8gMTApLnRvRml4ZWQoMSkgKyAnTScKICAgIH0KCiAgICAvKioKICAgICAqIFdoZXRoZXIgdGhlIGdpdmVuIGluc3RhbnQgZmFsbHMgaW4gdGhlIHRhcmlmZidzIHBlYWsgd2luZG93LgogICAgICogQHBhcmFtIG5vdyAtIGVwb2NoIG1pbGxpc2Vjb25kcy4KICAgICAqIEBwYXJhbSBwcmljaW5nIC0gdGhlIHByb2plY3Rpb24ncyB0YXJpZmYgZGVzY3JpcHRpb24uCiAgICAgKiBAcmV0dXJucyB0cnVlIGZvciB0aGUgcGVhayB0YXJpZmYuCiAgICAgKi8KICAgIGZ1bmN0aW9uIGlzUGVhayhub3csIHByaWNpbmcpIHsKICAgICAgdHJ5IHsKICAgICAgICBjb25zdCBzaGlmdGVkID0gbmV3IERhdGUobm93ICsgOCAqIDM2MDAgKiAxMDAwKQogICAgICAgIGNvbnN0IGRhdGUgPSBzaGlmdGVkLnRvSVNPU3RyaW5nKCkuc2xpY2UoMCwgMTApCiAgICAgICAgaWYgKHByaWNpbmcud2Vla2VuZFZhbGxleSAhPT0gZmFsc2UpIHsKICAgICAgICAgIGNvbnN0IHdlZWtkYXkgPSBzaGlmdGVkLmdldFVUQ0RheSgpCiAgICAgICAgICBpZiAod2Vla2RheSA9PT0gMCB8fCB3ZWVrZGF5ID09PSA2KSByZXR1cm4gZmFsc2UKICAgICAgICB9CiAgICAgICAgaWYgKEFycmF5LmlzQXJyYXkocHJpY2luZy5ob2xpZGF5cykgJiYgcHJpY2luZy5ob2xpZGF5cy5pbmNsdWRlcyhkYXRlKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgY29uc3QgaG91ciA9IHNoaWZ0ZWQuZ2V0VVRDSG91cnMoKQogICAgICAgIGZvciAoY29uc3QgcGFpciBvZiBBcnJheS5pc0FycmF5KHByaWNpbmcucGVha0hvdXJzKSA/IHByaWNpbmcucGVha0hvdXJzIDogW10pIHsKICAgICAgICAgIGlmIChob3VyID49IHBhaXJbMF0gJiYgaG91ciA8IHBhaXJbMV0pIHJldHVybiB0cnVlCiAgICAgICAgfQogICAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAgIHJldHVybiBmYWxzZQogICAgICB9CiAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIC8qKgogICAgICogUHJpY2UgdGhlIG5leHQgcmVxdWVzdCdzIHByb21wdCBwbHVzIGl0cyBleHBlY3RlZCBvdXRwdXQuCiAgICAgKiBAcGFyYW0gcHJvbXB0VG9rZW5zIC0gdG9rZW5zIHRoZSBuZXh0IHByb21wdCBpcyBleHBlY3RlZCB0byBiaWxsLgogICAgICogQHBhcmFtIHByaWNpbmcgLSB0aGUgcHJvamVjdGlvbidzIHRhcmlmZiBkZXNjcmlwdGlvbi4KICAgICAqIEBwYXJhbSBtb2RlbCAtIHRoZSByb3V0ZSB0aGUgbmV4dCByZXF1ZXN0IHdpbGwgdXNlOyBlbXB0eSB3aGVuIHVua25vd24uCiAgICAgKiBAcGFyYW0gaGl0UmF0aW8gLSBvYnNlcnZlZCBwcm9tcHQgY2FjaGUtaGl0IHNoYXJlLCAwLi4xLgogICAgICogQHBhcmFtIG91dHB1dFRva2VucyAtIGV4cGVjdGVkIGNvbXBsZXRpb24gdG9rZW5zLgogICAgICogQHJldHVybnMgZXN0aW1hdGVkIENOWSwgb3IgbnVsbCB3aGVuIHRoZSBwcm9tcHQgc2l6ZSBvciByb3V0ZSBpcyB1bmtub3duLgogICAgICovCiAgICBmdW5jdGlvbiBlc3RpbWF0ZUNvc3QocHJvbXB0VG9rZW5zLCBwcmljaW5nLCBtb2RlbCwgaGl0UmF0aW8sIG91dHB1dFRva2VucykgewogICAgICBpZiAodHlwZW9mIHByb21wdFRva2VucyAhPT0gJ251bWJlcicgfHwgIU51bWJlci5pc0Zpbml0ZShwcm9tcHRUb2tlbnMpIHx8IHByb21wdFRva2VucyA8PSAwKSByZXR1cm4gbnVsbAogICAgICAvLyBBbiB1bmtub3duIHJvdXRlIG1lYW5zIGFuIHVua25vd24gdGFyaWZmLiBHdWVzc2luZyB0aGUgY2hlYXBlc3QgdGllcgogICAgICAvLyB3b3VsZCBxdWlldGx5IHVuZGVyc3RhdGUgYSBwcm8tbW9kZWwgcmVxdWVzdCwgc28gc2hvdyBubyBlc3RpbWF0ZS4KICAgICAgaWYgKHR5cGVvZiBtb2RlbCAhPT0gJ3N0cmluZycgfHwgbW9kZWwgPT09ICcnKSByZXR1cm4gbnVsbAogICAgICBjb25zdCBtb2RlbHMgPSBwcmljaW5nLm1vZGVscyAmJiB0eXBlb2YgcHJpY2luZy5tb2RlbHMgPT09ICdvYmplY3QnID8gcHJpY2luZy5tb2RlbHMgOiB7fQogICAgICBjb25zdCBuZWVkbGUgPSBtb2RlbC50b0xvd2VyQ2FzZSgpCiAgICAgIGNvbnN0IGtleXMgPSBPYmplY3Qua2V5cyhtb2RlbHMpLmZpbHRlcihrZXkgPT4ga2V5ICE9PSAnX2RlZmF1bHQnKS5zb3J0KChhLCBiKSA9PiBiLmxlbmd0aCAtIGEubGVuZ3RoKQogICAgICBsZXQgcHJpY2UgPSBtb2RlbHNbbW9kZWxdCiAgICAgIGlmIChwcmljZSA9PT0gdW5kZWZpbmVkKSB7CiAgICAgICAgZm9yIChjb25zdCBrZXkgb2Yga2V5cykgewogICAgICAgICAgaWYgKG5lZWRsZS5pbmNsdWRlcyhrZXkudG9Mb3dlckNhc2UoKSkpIHsgcHJpY2UgPSBtb2RlbHNba2V5XTsgYnJlYWsgfQogICAgICAgIH0KICAgICAgfQogICAgICBpZiAocHJpY2UgPT09IHVuZGVmaW5lZCkgcHJpY2UgPSBtb2RlbHMuX2RlZmF1bHQKICAgICAgaWYgKHByaWNlID09PSB1bmRlZmluZWQpIHJldHVybiBudWxsCiAgICAgIGNvbnN0IHRpZXIgPSBpc1BlYWsoRGF0ZS5ub3coKSwgcHJpY2luZykgPyAxIDogMAogICAgICBjb25zdCByYXRpbyA9IHR5cGVvZiBoaXRSYXRpbyA9PT0gJ251bWJlcicgJiYgaGl0UmF0aW8gPj0gMCAmJiBoaXRSYXRpbyA8PSAxID8gaGl0UmF0aW8gOiAwCiAgICAgIGNvbnN0IHByb21wdENvc3QgPSAocHJvbXB0VG9rZW5zICogKCgxIC0gcmF0aW8pICogcHJpY2UubWlzc1t0aWVyXSArIHJhdGlvICogcHJpY2UuaGl0W3RpZXJdKSkgLyAxZTYKICAgICAgY29uc3Qgb3V0cHV0Q29zdCA9ICgob3V0cHV0VG9rZW5zIHx8IDApICogcHJpY2Uub3V0W3RpZXJdKSAvIDFlNgogICAgICByZXR1cm4gcHJvbXB0Q29zdCArIG91dHB1dENvc3QKICAgIH0KCiAgICAvKiogT25lIGxhYmVsbGVkIGZpZ3VyZSBpbiB0aGUgbGluZS4gKi8KICAgIGZ1bmN0aW9uIGZpZ3VyZShrZXksIGxhYmVsLCB2YWx1ZSkgewogICAgICByZXR1cm4gaCgnc3BhbicsIHsga2V5LCBjbGFzc05hbWU6ICdEY20taXRlbScgfSwKICAgICAgICBoKCdzcGFuJywgeyBjbGFzc05hbWU6ICdEY20ta2V5JyB9LCBsYWJlbCksCiAgICAgICAgaCgnc3BhbicsIHsgY2xhc3NOYW1lOiAnRGNtLXZhbHVlJyB9LCB2YWx1ZSkpCiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgY29tcG9zZXItZG9jayBzcGVuZCBsaW5lLgogICAgICogQHBhcmFtIHByb3BzIC0gc2xvdCBwcm9wcywgcGx1cyB0aGUgbG9jYWxlIHNlYXQgdGhlIG93bmVyIHBhc3Nlcy4KICAgICAqLwogICAgZnVuY3Rpb24gQ29zdE1ldGVyKHByb3BzKSB7CiAgICAgIGNvbnN0IHVzZVByb2plY3Rpb24gPSBwcm9wcy51c2VQcm9qZWN0aW9uCiAgICAgIGNvbnN0IHNwZW50ID0gdXNlUHJvamVjdGlvbignY29zdE1ldGVyJykKICAgICAgY29uc3QgcHJlc3N1cmUgPSB1c2VQcm9qZWN0aW9uKCdjb250ZXh0UHJlc3N1cmUnKQogICAgICAvLyBQZWFrL29mZi1wZWFrIGFuZCB0aGUgZmluaXNoZWQtdHVybiBzdGF0ZSBtb3ZlIHdpdGggdGhlIHdhbGwgY2xvY2ssIHNvCiAgICAgIC8vIHRoZSBsaW5lIHJlLXJlYWRzIHRoZSB0YXJpZmYgb25jZSBhIG1pbnV0ZSBldmVuIHdpdGhvdXQgbmV3IGV2ZW50cy4KICAgICAgY29uc3QgWywgdGlja10gPSBSZWFjdC51c2VTdGF0ZSgwKQogICAgICBSZWFjdC51c2VFZmZlY3QoKCkgPT4gewogICAgICAgIGNvbnN0IGlkID0gc2V0SW50ZXJ2YWwoKCkgPT4geyB0aWNrKG4gPT4gbiArIDEpIH0sIDYwXzAwMCkKICAgICAgICByZXR1cm4gKCkgPT4geyBjbGVhckludGVydmFsKGlkKSB9CiAgICAgIH0sIFtdKQogICAgICBjb25zdCB0ID0gdHlwZW9mIHByb3BzLnQgPT09ICdmdW5jdGlvbicKICAgICAgICA/IHByb3BzLnQKICAgICAgICA6IGtleSA9PiAoeyBlc3RpbWF0ZTogemguZXN0aW1hdGUsIHR1cm46IHpoLnR1cm4sIHNlc3Npb246IHpoLnNlc3Npb24sIHVua25vd246IHpoLnVua25vd24gfSlba2V5XSA/PyBrZXkKCiAgICAgIC8vIEEgYnJhbmQtbmV3IFNlc3Npb24gc3RheXMgY2xlYW4gdW50aWwgaXRzIGZpcnN0IFR1cm4gb3BlbnM7IGZyb20gdGhlbgogICAgICAvLyBvbiB0aGUgcm93IHBlcnNpc3RzIGZvciB0aGlzIFNlc3Npb24uCiAgICAgIGlmIChzcGVudCA9PT0gdW5kZWZpbmVkIHx8IHNwZW50ID09PSBudWxsKSByZXR1cm4gbnVsbAogICAgICBpZiAoc3BlbnQuc2Vzc2lvbi5yZXF1ZXN0cyA9PT0gMCAmJiBzcGVudC50dXJuLm51bWJlciA9PT0gMCkgcmV0dXJuIG51bGwKCiAgICAgIGNvbnN0IGN1cnJlbmN5ID0gdHlwZW9mIHNwZW50LmN1cnJlbmN5ID09PSAnc3RyaW5nJyA/IHNwZW50LmN1cnJlbmN5IDogJ8KlJwogICAgICBjb25zdCBwcm9qZWN0ZWQgPSBwcmVzc3VyZSA9PT0gdW5kZWZpbmVkIHx8IHByZXNzdXJlID09PSBudWxsID8gdW5kZWZpbmVkIDogcHJlc3N1cmUucHJvamVjdGVkVG9rZW5zCiAgICAgIGNvbnN0IGVzdGltYXRlID0gZXN0aW1hdGVDb3N0KAogICAgICAgIHByb2plY3RlZCwgc3BlbnQucHJpY2luZywgc3BlbnQubW9kZWwsIHNwZW50LmVzdGltYXRlLmhpdFJhdGlvLCBzcGVudC5lc3RpbWF0ZS5vdXRwdXRUb2tlbnMsCiAgICAgICkKICAgICAgY29uc3QgZXN0aW1hdGVUZXh0ID0gZXN0aW1hdGVNb25leShlc3RpbWF0ZSwgY3VycmVuY3kpCiAgICAgIGNvbnN0IHR1cm5UZXh0ID0gc3BlbnRNb25leShzcGVudC50dXJuLmNvc3QsIGN1cnJlbmN5KSA/PyB0KCd1bmtub3duJykKICAgICAgY29uc3Qgc2Vzc2lvblRleHQgPSBzcGVudE1vbmV5KHNwZW50LnNlc3Npb24uY29zdCwgY3VycmVuY3kpID8/IHQoJ3Vua25vd24nKQogICAgICBjb25zdCBpbmZsaWdodCA9IHNwZW50LnR1cm4uaW5mbGlnaHQgPT09IHRydWUKICAgICAgY29uc3QgcHJpY2VUaWVyID0gaXNQZWFrKERhdGUubm93KCksIHNwZW50LnByaWNpbmcpID8gdCgncGVhaycpIDogdCgndmFsbGV5JykKCiAgICAgIGNvbnN0IGRldGFpbCA9IFsKICAgICAgICAuLi5lc3RpbWF0ZVRleHQgPT09IG51bGwgPyBbXSA6IFt0KCd0aXBFc3RpbWF0ZScsIHsgdmFsdWU6IGVzdGltYXRlVGV4dCB9KV0sCiAgICAgICAgdCgndGlwU2Vzc2lvbicsIHsgdmFsdWU6IHNlc3Npb25UZXh0IH0pLAogICAgICAgIHQoJ3RpcFR1cm4nLCB7IHZhbHVlOiB0dXJuVGV4dCB9KSwKICAgICAgICB0KCd0aXBMYXN0JywgeyB2YWx1ZTogc3BlbnRNb25leShzcGVudC5lc3RpbWF0ZS5sYXN0Q29zdCwgY3VycmVuY3kpID8/IHQoJ3Vua25vd24nKSB9KSwKICAgICAgICB0KCd0aXBSZXF1ZXN0cycsIHsgY291bnQ6IHNwZW50LnNlc3Npb24ucmVxdWVzdHMgfSksCiAgICAgICAgdCgndGlwVG9rZW5zJywgewogICAgICAgICAgbWlzczogdG9rZW5zKHNwZW50LnNlc3Npb24ubWlzc1Rva2VucyArIHNwZW50LnNlc3Npb24ud3JpdGVUb2tlbnMpLAogICAgICAgICAgaGl0OiB0b2tlbnMoc3BlbnQuc2Vzc2lvbi5oaXRUb2tlbnMpLAogICAgICAgICAgb3V0OiB0b2tlbnMoc3BlbnQuc2Vzc2lvbi5vdXRUb2tlbnMpLAogICAgICAgIH0pLAogICAgICAgIHNwZW50LmVzdGltYXRlLmhpdFJhdGlvID4gMAogICAgICAgICAgPyB0KCd0aXBCYXNpcycsIHsgcGVyY2VudDogTWF0aC5yb3VuZChzcGVudC5lc3RpbWF0ZS5oaXRSYXRpbyAqIDEwMCkgfSkKICAgICAgICAgIDogdCgndGlwQmFzaXNOb25lJyksCiAgICAgICAgLi4uaW5mbGlnaHQgPyBbdCgndGlwSW5mbGlnaHQnKV0gOiBbXSwKICAgICAgICBwcmljZVRpZXIsCiAgICAgIF0uam9pbignXG4nKQoKICAgICAgY29uc3QgaXRlbXMgPSBbXQogICAgICBpZiAoZXN0aW1hdGVUZXh0ID09PSBudWxsKSB7CiAgICAgICAgaXRlbXMucHVzaChoKCdzcGFuJywgeyBrZXk6ICdlc3RpbWF0ZScsIGNsYXNzTmFtZTogJ0RjbS1pdGVtJywgdGl0bGU6IHQoJ3RpcFBlbmRpbmcnKSB9LAogICAgICAgICAgaCgnc3BhbicsIHsgY2xhc3NOYW1lOiAnRGNtLWtleScgfSwgdCgnZXN0aW1hdGUnKSksCiAgICAgICAgICBoKCdzcGFuJywgeyBjbGFzc05hbWU6ICdEY20tdmFsdWUnIH0sIHQoJ3Vua25vd24nKSkpKQogICAgICB9IGVsc2UgewogICAgICAgIGl0ZW1zLnB1c2goZmlndXJlKCdlc3RpbWF0ZScsIHQoJ2VzdGltYXRlJyksIGVzdGltYXRlVGV4dCkpCiAgICAgIH0KICAgICAgaXRlbXMucHVzaChoKCdzcGFuJywgeyBrZXk6ICdzZXAxJywgY2xhc3NOYW1lOiAnRGNtLXNlcCcsICdhcmlhLWhpZGRlbic6IHRydWUgfSwgJ8K3JykpCiAgICAgIC8vIGArYCBtYXJrcyB0aGF0IHRoZSByZXF1ZXN0IG9uIHRoZSB3aXJlIGlzIG5vdCBiaWxsZWQgeWV0LgogICAgICBpdGVtcy5wdXNoKGZpZ3VyZSgndHVybicsIHQoJ3R1cm4nKSwgaW5mbGlnaHQgPyB0dXJuVGV4dCArICcrJyA6IHR1cm5UZXh0KSkKICAgICAgaXRlbXMucHVzaChoKCdzcGFuJywgeyBrZXk6ICdzZXAyJywgY2xhc3NOYW1lOiAnRGNtLXNlcCcsICdhcmlhLWhpZGRlbic6IHRydWUgfSwgJ8K3JykpCiAgICAgIGl0ZW1zLnB1c2goZmlndXJlKCdzZXNzaW9uJywgdCgnc2Vzc2lvbicpLCBzZXNzaW9uVGV4dCkpCgogICAgICByZXR1cm4gaCgnc3BhbicsIHsKICAgICAgICBjbGFzc05hbWU6ICdEY20tcm9vdCcsCiAgICAgICAgcm9sZTogJ2dyb3VwJywKICAgICAgICAnYXJpYS1sYWJlbCc6IHQoJ2FyaWEnKSwKICAgICAgICB0aXRsZTogZGV0YWlsLAogICAgICB9LCBpdGVtcykKICAgIH0KCiAgICAvKioKICAgICAqIFJlZ2lzdGVyIHRoZSBkaWN0aW9uYXJpZXMsIHRoZSBzdHlsZXNoZWV0IGFuZCB0aGUgZG9jayBlbnRyeS4KICAgICAqIEBwYXJhbSBjdHggLSB0aGUgY2xpZW50IHBsdWdpbiBjb250ZXh0LgogICAgICovCiAgICBmdW5jdGlvbiBhcHBseShjdHgpIHsKICAgICAgY3R4LmVmZmVjdCgoKSA9PiBjdHgubG9jYWxlLnJlZ2lzdGVyKE5TLCB7IHpoLCBlbiB9KSwgJ2Nvc3QtZ2F1Z2U6IGRpY3Rpb25hcmllcycpCiAgICAgIGN0eC5lZmZlY3QoKCkgPT4gewogICAgICAgIGlmICh0eXBlb2YgZG9jdW1lbnQgPT09ICd1bmRlZmluZWQnKSByZXR1cm4gKCkgPT4ge30KICAgICAgICBjb25zdCB0YWcgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdzdHlsZScpCiAgICAgICAgdGFnLmRhdGFzZXQucGx1Z2luID0gJ2RzaC1jb3N0LWdhdWdlJwogICAgICAgIHRhZy50ZXh0Q29udGVudCA9IENTUwogICAgICAgIGRvY3VtZW50LmhlYWQuYXBwZW5kQ2hpbGQodGFnKQogICAgICAgIHJldHVybiAoKSA9PiB7IHRhZy5yZW1vdmUoKSB9CiAgICAgIH0sICdjb3N0LWdhdWdlOiBzdHlsZXNoZWV0JykKICAgICAgY3R4LnNsb3RzLmluamVjdCgnY29udmVyc2F0aW9uLmNvbXBvc2VyLmRvY2snLCAoKSA9PiBjdHguc2xvdHMucmVnaXN0ZXIoewogICAgICAgIG5hbWU6ICdjb252ZXJzYXRpb24uY29tcG9zZXIuZG9jaycsCiAgICAgICAgaWQ6ICdjb3N0LWdhdWdlJywKICAgICAgICBvcmRlcjogMiwKICAgICAgICBsb2NhbGU6IE5TLAogICAgICB9LCBDb3N0TWV0ZXIpKQogICAgfQoKICAgIHJldHVybiB7IGluamVjdDogWydzbG90cycsICdsb2NhbGUnXSwgYXBwbHkgfQogIH0sCn0p
+/**
+ * Client half of `dsh-cost-gauge`: the live spend line under the composer.
+ *
+ * Every figure comes from a Host-computed projection, so the browser never
+ * folds session events itself. `costMeter` carries exact, already-priced spend
+ * from provider-reported usage; `contextPressure` carries what the next
+ * request's prompt will cost. Their product is the estimate, and it is
+ * rendered as an estimate (`≈`) while the exact figures keep four decimals.
+ */
+
+window.__ModuleLoader__.load({
+  id: 'dsh-cost-gauge',
+  factory(require) {
+    const React = require('react')
+    const h = React.createElement
+
+    const NS = 'dsh-cost-gauge'
+
+    const zh = {
+      aria: '额度花费',
+      estimate: '下次',
+      turn: '本轮',
+      session: '会话',
+      unknown: '—',
+      tipEstimate: '下一次请求预计 {value}',
+      tipSession: '本会话已花 {value}',
+      tipTurn: '本轮已花 {value}',
+      tipLast: '上次请求 {value}',
+      tipRequests: '已完成 {count} 次模型请求',
+      tipTokens: '会话 token · 输入 {miss} · 缓存 {hit} · 输出 {out}',
+      tipBasis: '估算按实测缓存命中 {percent}%',
+      tipBasisNone: '估算按全未命中计（上限）',
+      tipInflight: '本次请求进行中，完成后计入',
+      peak: '高峰时段',
+      valley: '闲时时段',
+      tipPending: '完成一次模型请求后开始估算',
+    }
+
+    const en = {
+      aria: 'Credit spend',
+      estimate: 'Next',
+      turn: 'Turn',
+      session: 'Session',
+      unknown: '—',
+      tipEstimate: 'Next request: about {value}',
+      tipSession: 'This session: {value}',
+      tipTurn: 'This turn: {value}',
+      tipLast: 'Last request: {value}',
+      tipRequests: '{count} model requests completed',
+      tipTokens: 'session tokens · in {miss} · cache {hit} · out {out}',
+      tipBasis: 'Estimated with a {percent}% cache hit rate',
+      tipBasisNone: 'Estimated as all cache misses (upper bound)',
+      tipInflight: 'A request is in flight; billed when it lands',
+      peak: 'Peak hours',
+      valley: 'Off-peak',
+      tipPending: 'Estimated after the first completed request',
+    }
+
+    const CSS = `
+.Dcm-root{display:inline-flex;align-items:center;gap:6px;flex:none;color:var(--dsw-alias-label-tertiary);
+ font-family:inherit;font-size:var(--dsh-content-font-size-secondary,13px);
+ line-height:calc(20px + var(--dsh-content-font-delta-secondary,0px));
+ font-variant-numeric:tabular-nums;white-space:nowrap;cursor:help}
+.Dcm-item{display:inline-flex;align-items:center}
+.Dcm-key{margin-right:4px}
+.Dcm-value{color:var(--dsw-alias-label-primary);font-weight:500}
+.Dcm-sep{color:var(--dsw-alias-label-dimmed,var(--dsw-alias-label-tertiary))}
+@media (hover:hover){.Dcm-root:hover{color:var(--dsw-alias-label-secondary)}}
+`
+
+    /**
+     * Group the integer part with thousands separators.
+     * @param text - plain decimal digits.
+     * @returns the grouped text.
+     */
+    function group(text) {
+      return text.replace(/\B(?=(\d{3})+(?!\d))/g, ',')
+    }
+
+    /**
+     * Format exact spend. The width stays stable from zero upwards, so the
+     * centered dock does not reflow when the first request lands.
+     * @param value - spend in CNY.
+     * @param currency - currency symbol.
+     * @returns the amount, or null for a missing figure.
+     */
+    function spentMoney(value, currency) {
+      if (typeof value !== 'number' || !Number.isFinite(value) || value < 0) return null
+      if (value < 1) return currency + value.toFixed(4)
+      const [whole, fraction] = value.toFixed(2).split('.')
+      return currency + group(whole) + '.' + fraction
+    }
+
+    /**
+     * Format an estimate: `≈` plus two significant digits, so a guess never
+     * wears the precision of the exact figures beside it.
+     * @param value - estimated spend in CNY.
+     * @param currency - currency symbol.
+     * @returns the estimated amount, or null when there is nothing to price.
+     */
+    function estimateMoney(value, currency) {
+      if (typeof value !== 'number' || !Number.isFinite(value) || value <= 0) return null
+      const digits = value >= 0.1 ? 2 : value >= 0.01 ? 3 : 4
+      const rounded = Number(value.toFixed(digits))
+      if (rounded === 0) return '≈<' + currency + '0.0001'
+      return '≈' + currency + rounded.toFixed(digits)
+    }
+
+    /**
+     * Compact token count for the tooltip.
+     * @param value - token count.
+     * @returns a short figure such as 12.3K.
+     */
+    function tokens(value) {
+      const n = typeof value === 'number' && Number.isFinite(value) ? value : 0
+      if (n < 1000) return String(n)
+      if (n < 1e6) return (Math.round(n / 100) / 10).toFixed(1) + 'K'
+      return (Math.round(n / 1e5) / 10).toFixed(1) + 'M'
+    }
+
+    /**
+     * Whether the given instant falls in the tariff's peak window.
+     * @param now - epoch milliseconds.
+     * @param pricing - the projection's tariff description.
+     * @returns true for the peak tariff.
+     */
+    function isPeak(now, pricing) {
+      try {
+        const shifted = new Date(now + 8 * 3600 * 1000)
+        const date = shifted.toISOString().slice(0, 10)
+        if (pricing.weekendValley !== false) {
+          const weekday = shifted.getUTCDay()
+          if (weekday === 0 || weekday === 6) return false
+        }
+        if (Array.isArray(pricing.holidays) && pricing.holidays.includes(date)) return false
+        const hour = shifted.getUTCHours()
+        for (const pair of Array.isArray(pricing.peakHours) ? pricing.peakHours : []) {
+          if (hour >= pair[0] && hour < pair[1]) return true
+        }
+      } catch (error) {
+        return false
+      }
+      return false
+    }
+
+    /**
+     * Price the next request's prompt plus its expected output.
+     * @param promptTokens - tokens the next prompt is expected to bill.
+     * @param pricing - the projection's tariff description.
+     * @param model - the route the next request will use; empty when unknown.
+     * @param hitRatio - observed prompt cache-hit share, 0..1.
+     * @param outputTokens - expected completion tokens.
+     * @returns estimated CNY, or null when the prompt size or route is unknown.
+     */
+    function estimateCost(promptTokens, pricing, model, hitRatio, outputTokens) {
+      if (typeof promptTokens !== 'number' || !Number.isFinite(promptTokens) || promptTokens <= 0) return null
+      // An unknown route means an unknown tariff. Guessing the cheapest tier
+      // would quietly understate a pro-model request, so show no estimate.
+      if (typeof model !== 'string' || model === '') return null
+      const models = pricing.models && typeof pricing.models === 'object' ? pricing.models : {}
+      const needle = model.toLowerCase()
+      const keys = Object.keys(models).filter(key => key !== '_default').sort((a, b) => b.length - a.length)
+      let price = models[model]
+      if (price === undefined) {
+        for (const key of keys) {
+          if (needle.includes(key.toLowerCase())) { price = models[key]; break }
+        }
+      }
+      if (price === undefined) price = models._default
+      if (price === undefined) return null
+      const tier = isPeak(Date.now(), pricing) ? 1 : 0
+      const ratio = typeof hitRatio === 'number' && hitRatio >= 0 && hitRatio <= 1 ? hitRatio : 0
+      const promptCost = (promptTokens * ((1 - ratio) * price.miss[tier] + ratio * price.hit[tier])) / 1e6
+      const outputCost = ((outputTokens || 0) * price.out[tier]) / 1e6
+      return promptCost + outputCost
+    }
+
+    /** One labelled figure in the line. */
+    function figure(key, label, value) {
+      return h('span', { key, className: 'Dcm-item' },
+        h('span', { className: 'Dcm-key' }, label),
+        h('span', { className: 'Dcm-value' }, value))
+    }
+
+    /**
+     * The composer-dock spend line.
+     * @param props - slot props, plus the locale seat the owner passes.
+     */
+    function CostMeter(props) {
+      const useProjection = props.useProjection
+      const spent = useProjection('costMeter')
+      const pressure = useProjection('contextPressure')
+      // Peak/off-peak and the finished-turn state move with the wall clock, so
+      // the line re-reads the tariff once a minute even without new events.
+      const [, tick] = React.useState(0)
+      React.useEffect(() => {
+        const id = setInterval(() => { tick(n => n + 1) }, 60_000)
+        return () => { clearInterval(id) }
+      }, [])
+      const t = typeof props.t === 'function'
+        ? props.t
+        : key => ({ estimate: zh.estimate, turn: zh.turn, session: zh.session, unknown: zh.unknown })[key] ?? key
+
+      // A brand-new Session stays clean until its first Turn opens; from then
+      // on the row persists for this Session.
+      if (spent === undefined || spent === null) return null
+      if (spent.session.requests === 0 && spent.turn.number === 0) return null
+
+      const currency = typeof spent.currency === 'string' ? spent.currency : '¥'
+      const projected = pressure === undefined || pressure === null ? undefined : pressure.projectedTokens
+      const estimate = estimateCost(
+        projected, spent.pricing, spent.model, spent.estimate.hitRatio, spent.estimate.outputTokens,
+      )
+      const estimateText = estimateMoney(estimate, currency)
+      const turnText = spentMoney(spent.turn.cost, currency) ?? t('unknown')
+      const sessionText = spentMoney(spent.session.cost, currency) ?? t('unknown')
+      const inflight = spent.turn.inflight === true
+      const priceTier = isPeak(Date.now(), spent.pricing) ? t('peak') : t('valley')
+
+      const detail = [
+        ...estimateText === null ? [] : [t('tipEstimate', { value: estimateText })],
+        t('tipSession', { value: sessionText }),
+        t('tipTurn', { value: turnText }),
+        t('tipLast', { value: spentMoney(spent.estimate.lastCost, currency) ?? t('unknown') }),
+        t('tipRequests', { count: spent.session.requests }),
+        t('tipTokens', {
+          miss: tokens(spent.session.missTokens + spent.session.writeTokens),
+          hit: tokens(spent.session.hitTokens),
+          out: tokens(spent.session.outTokens),
+        }),
+        spent.estimate.hitRatio > 0
+          ? t('tipBasis', { percent: Math.round(spent.estimate.hitRatio * 100) })
+          : t('tipBasisNone'),
+        ...inflight ? [t('tipInflight')] : [],
+        priceTier,
+      ].join('\n')
+
+      const items = []
+      if (estimateText === null) {
+        items.push(h('span', { key: 'estimate', className: 'Dcm-item', title: t('tipPending') },
+          h('span', { className: 'Dcm-key' }, t('estimate')),
+          h('span', { className: 'Dcm-value' }, t('unknown'))))
+      } else {
+        items.push(figure('estimate', t('estimate'), estimateText))
+      }
+      items.push(h('span', { key: 'sep1', className: 'Dcm-sep', 'aria-hidden': true }, '·'))
+      // `+` marks that the request on the wire is not billed yet.
+      items.push(figure('turn', t('turn'), inflight ? turnText + '+' : turnText))
+      items.push(h('span', { key: 'sep2', className: 'Dcm-sep', 'aria-hidden': true }, '·'))
+      items.push(figure('session', t('session'), sessionText))
+
+      return h('span', {
+        className: 'Dcm-root',
+        role: 'group',
+        'aria-label': t('aria'),
+        title: detail,
+      }, items)
+    }
+
+    /**
+     * Register the dictionaries, the stylesheet and the dock entry.
+     * @param ctx - the client plugin context.
+     */
+    function apply(ctx) {
+      ctx.effect(() => ctx.locale.register(NS, { zh, en }), 'cost-gauge: dictionaries')
+      ctx.effect(() => {
+        if (typeof document === 'undefined') return () => {}
+        const tag = document.createElement('style')
+        tag.dataset.plugin = 'dsh-cost-gauge'
+        tag.textContent = CSS
+        document.head.appendChild(tag)
+        return () => { tag.remove() }
+      }, 'cost-gauge: stylesheet')
+      ctx.slots.inject('conversation.composer.dock', () => ctx.slots.register({
+        name: 'conversation.composer.dock',
+        id: 'cost-gauge',
+        order: 2,
+        locale: NS,
+      }, CostMeter))
+    }
+
+    return { inject: ['slots', 'locale'], apply }
+  },
+})

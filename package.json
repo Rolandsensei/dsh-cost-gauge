@@ -1,1 +1,59 @@
-ewogICJuYW1lIjogImRzaC1jb3N0LWdhdWdlIiwKICAidmVyc2lvbiI6ICIxLjAuMCIsCiAgImRlc2NyaXB0aW9uIjogIkxpdmUgY3JlZGl0IHNwZW5kIHVuZGVyIHRoZSBjb21wb3NlcjogZXN0aW1hdGVkIGNvc3Qgb2YgdGhlIG5leHQgcmVxdWVzdCBwbHVzIHdoYXQgdGhlIGN1cnJlbnQgdHVybiBhbmQgc2Vzc2lvbiBhbHJlYWR5IHNwZW50LiDCtyDovpPlhaXmoYbkuIvmlrnnmoTlrp7ml7boirHotLnmnaHvvJrkuIvmrKHor7fmsYLpooTorqHoirHlpJrlsJHvvIzmnKzova7lkozmnKzkvJror53lt7Lnu4/oirHkuoblpJrlsJHjgIIiLAogICJ0eXBlIjogIm1vZHVsZSIsCiAgImV4cG9ydHMiOiB7CiAgICAiLiI6ICIuL2luZGV4LmpzIiwKICAgICIuL2NsaWVudCI6ICIuL2NsaWVudC5qcyIsCiAgICAiLi9sb2NhbGUvKi5qc29uIjogIi4vbG9jYWxlLyouanNvbiIsCiAgICAiLi9pY29uIjogIi4vaWNvbi5zdmciCiAgfSwKICAiZmlsZXMiOiBbCiAgICAiaW5kZXguanMiLAogICAgImNsaWVudC5qcyIsCiAgICAiY29yZGlzLnBhdGNoLnltbCIsCiAgICAibG9jYWxlLyouanNvbiIsCiAgICAiaWNvbi5zdmciLAogICAgIm1hcmtldC8qLnltbCIsCiAgICAiUkVBRE1FLm1kIiwKICAgICJMSUNFTlNFIgogIF0sCiAgImtleXdvcmRzIjogWwogICAgImRzaCIsCiAgICAiZHNoLXBsdWdpbiIsCiAgICAiZGVlcHNlZWstaGFybmVzcyIsCiAgICAiZGVlcHNlZWsiLAogICAgImNvc3QiLAogICAgInNwZW5kIiwKICAgICJ1c2FnZSIsCiAgICAiYmlsbGluZyIsCiAgICAidG9rZW4iCiAgXSwKICAibGljZW5zZSI6ICJNSVQiLAogICJhdXRob3IiOiAiUm9sYW5kc2Vuc2VpIiwKICAicmVwb3NpdG9yeSI6IHsKICAgICJ0eXBlIjogImdpdCIsCiAgICAidXJsIjogImdpdCtodHRwczovL2dpdGh1Yi5jb20vUm9sYW5kc2Vuc2VpL2RzaC1jb3N0LWdhdWdlLmdpdCIKICB9LAogICJob21lcGFnZSI6ICJodHRwczovL2dpdGh1Yi5jb20vUm9sYW5kc2Vuc2VpL2RzaC1jb3N0LWdhdWdlI3JlYWRtZSIsCiAgImJ1Z3MiOiB7CiAgICAidXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9Sb2xhbmRzZW5zZWkvZHNoLWNvc3QtZ2F1Z2UvaXNzdWVzIgogIH0sCiAgImVuZ2luZXMiOiB7CiAgICAibm9kZSI6ICJeMjIuMTkgfHwgPj0yNCIsCiAgICAiZHNoIjogIj49MC4yLjItcmMuMSIKICB9LAogICJkc2giOiB7CiAgICAiYnVuZGxlIjogewogICAgICAicGF0Y2giOiAiLi9jb3JkaXMucGF0Y2gueW1sIgogICAgfSwKICAgICJjbGllbnQiOiB7CiAgICAgICJwbGF0Zm9ybSI6ICJ3ZWIiLAogICAgICAiaW1tZWRpYXRlbHkiOiB0cnVlLAogICAgICAiaW5qZWN0IjogWwogICAgICAgICJAZGVlcHNlZWstYWkvZHNoLWNsaWVudC11aS1jb252ZXJzYXRpb24iCiAgICAgIF0KICAgIH0KICB9Cn0=
+{
+  "name": "dsh-cost-gauge",
+  "version": "1.0.0",
+  "description": "Live credit spend under the composer: estimated cost of the next request plus what the current turn and session already spent. · 输入框下方的实时花费条：下次请求预计花多少，本轮和本会话已经花了多少。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "market/*.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "cost",
+    "spend",
+    "usage",
+    "billing",
+    "token"
+  ],
+  "license": "MIT",
+  "author": "Rolandsensei",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rolandsensei/dsh-cost-gauge.git"
+  },
+  "homepage": "https://github.com/Rolandsensei/dsh-cost-gauge#readme",
+  "bugs": {
+    "url": "https://github.com/Rolandsensei/dsh-cost-gauge/issues"
+  },
+  "engines": {
+    "node": "^22.19 || >=24",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

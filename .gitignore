@@ -1,1 +1,4 @@
-bm9kZV9tb2R1bGVzLwoqLmxvZwouRFNfU3RvcmUKVGh1bWJzLmRi
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

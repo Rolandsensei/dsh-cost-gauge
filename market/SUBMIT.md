@@ -1,1 +1,56 @@
-IyDkuIrmnrbliLAgRFNIIOaPkuS7tuW4guWcuiDCtyBTdWJtaXR0aW5nIHRvIHRoZSBEU0ggcGx1Z2luIG1hcmtldAoK5biC5Zy65YiX6KGo5p2l6Ieq57K+6YCJ5LuT5bqTIFthd2Vzb21lLWRzaC1wbHVnaW4vYXdlc29tZS1kc2gtcGx1Z2luXShodHRwczovL2dpdGh1Yi5jb20vYXdlc29tZS1kc2gtcGx1Z2luL2F3ZXNvbWUtZHNoLXBsdWdpbinvvIwKYGRzaC1tYXJrZXRgIOS4jiBbYXdlc29tZS1kc2gtcGx1Z2luLmNvbV0oaHR0cHM6Ly9hd2Vzb21lLWRzaC1wbHVnaW4uY29tKSDpg73mjInlroPmlLblvZXjgILkuIrmnrYgPSDlvoDpgqPkuKrku5PlupPmj5DkuIDkuKogUFLvvIwqKuWPquWKoOS4gOS4quaWh+S7tioq44CCCgojIyAxLiDmj5AgUFLvvIjllK/kuIDpnIDopoHkurrlt6XnmoTkuIDmraXvvIkKCjEuIEZvcmsgW2F3ZXNvbWUtZHNoLXBsdWdpbi9hd2Vzb21lLWRzaC1wbHVnaW5dKGh0dHBzOi8vZ2l0aHViLmNvbS9hd2Vzb21lLWRzaC1wbHVnaW4vYXdlc29tZS1kc2gtcGx1Z2luKeOAggoyLiDmiormnKznm67lvZXnmoQgYFJvbGFuZHNlbnNlaV9fZHNoLWNvc3QtZ2F1Z2UueW1sYCDmlL7liLAgYGRhdGEvcGx1Z2lucy9Sb2xhbmRzZW5zZWlfX2RzaC1jb3N0LWdhdWdlLnltbGAKICAg77yI5paH5Lu25ZCN5b+F6aG75pivIGA8b3duZXI+X188cmVwbz4ueW1sYO+8jOi3r+W+hOaYryBgZGF0YS9wbHVnaW5zL2DvvInjgIIKMy4g5o+QIFBS77yM5q2j5paH55So5LiL6Z2i55qE5qih5p2/44CCCgo+IOKaoO+4jyDor6Xku5PlupPopoHmsYIqKuS7k+W6k+WIm+W7uua7oSAxIOWkqSoq5omN5Lya5ZCI5bm277yM5omA5Lul5LuT5bqT5Yia5bu65aW95pe2IFBSIOS8muiiq+aMguS9j++8jOesrOS6jOWkqeWGjeaPkO+8iOaIluaPkOS6huetie+8ieOAggoKIyMjIFBSIOato+aWh+aooeadvwoKYGBgbWFya2Rvd24KLSBbeF0gSSBhZGRlZCBvbmUgZmlsZSBhdCBgZGF0YS9wbHVnaW5zL1JvbGFuZHNlbnNlaV9fZHNoLWNvc3QtZ2F1Z2UueW1sYAotIFt4XSBNeSByZXBvJ3MgYHBhY2thZ2UuanNvbmAgZGVjbGFyZXMgYGRzaC5idW5kbGVgCi0gW3hdIE15IHJlcG8gaXMgYXQgbGVhc3QgMSBkYXkgb2xkCi0gW3hdIGBjYXRlZ29yeWAgaXMgYHVzYWdlYAotIFt4XSBEZXNjcmlwdGlvbiBzdGF0ZXMgd2hhdCB0aGUgcGx1Z2luIGRvZXMKLSBbeF0gTXkgcmVwbyBoYXMgdGhlIGBkc2gtcGx1Z2luYCB0b3BpYwoKIyMjIFdoYXQgaXQgZG9lcwoKQWRkcyBhIGxpdmUgc3BlbmQgbGluZSB1bmRlciB0aGUgbWVzc2FnZSBjb21wb3NlciBpbiBEZWVwU2VlayBIYXJuZXNzOiB0aGUgbmV4dCByZXF1ZXN0J3MKZXN0aW1hdGVkIGNvc3QsIHRoZSBjdXJyZW50IHR1cm4ncyBzcGVuZCwgYW5kIHRoZSBzZXNzaW9uIHRvdGFsLCBwcmljZWQgaW4gQ05ZIHdpdGggdGhlCkRlZXBTZWVrIHBlYWsvb2ZmLXBlYWsgdGFyaWZmLgoKQ29zdCBpcyBmb2xkZWQgZnJvbSBwcm92aWRlci1yZXBvcnRlZCB0b2tlbiB1c2FnZSBpbiB0aGUgZHVyYWJsZSBzZXNzaW9uIGxvZywgc28gY29tcGxldGVkCnJlcXVlc3RzIGFyZSBleGFjdCBhbmQgcmVwbGF5IGlkZW50aWNhbGx5IGFmdGVyIHJlc3VtZSBvciBmb3JrLiBUaGUgcGx1Z2luIG1ha2VzIG5vIG5ldHdvcmsKcmVxdWVzdHMgYW5kIHJlYWRzIG5vIGNyZWRlbnRpYWxzLiBHcmFudWxhcml0eSBpcyBvbmUgbW9kZWwgcmVxdWVzdDsgdGhlIHNlc3Npb24gZmlndXJlIGNvdmVycwp0aGF0IHNlc3Npb24ncyBvd24gcmVxdWVzdHMgb25seS4KClplcm8gcnVudGltZSBkZXBlbmRlbmNpZXMsIG5vIGJ1aWxkIHN0ZXAuCmBgYAoKIyMgMi4g5LuT5bqT6KaB5rGC6Ieq5p+lCgp8IOimgeaxgiB8IOeKtuaAgSB8CnwgLS0tIHwgLS0tIHwKfCBgcGFja2FnZS5qc29uYCDlo7DmmI4gYGRzaC5idW5kbGVgIHwg4pyFIGBjb3JkaXMucGF0Y2gueW1sYCB8Cnwg5LuT5bqT6K+d6aKYIGBkc2gtcGx1Z2luYCB8IOKsnCDlu7rku5PlkI7lnKjku5PlupPpppbpobUgQWJvdXQg6YeM5YqgIHwKfCDku5PlupPmu6EgMSDlpKkgfCDirJwg5bu65LuT5b2T5aSp5LiN566XIHwKfCBgY2F0ZWdvcnlgIOWQiOazlSB8IOKchSBgdXNhZ2VgIHwKfCDmj4/ov7Dlj6rorrLlip/og70gfCDinIUg6KeBIHltbCB8Cnwg5oiq5Zu+77yI5Y+v6YCJ77yJIHwg4qycIOS7k+W6k+agueaUviBgc2NyZWVuc2hvdHMuanNvbmAg5YiX5Zu+54mH6Lev5b6E5Y2z5Y+v77yM5LiN5b+F5YaN5o+QIFBSIHwKfCBucG0g5Y+R5biD77yI5Y+v6YCJ77yJIHwg4qycIOmcgCBucG0g6LSm5Y+377yb5LiN5Y+R5biD5Lmf6IO95LuOIEdpdEh1YiDoo4UgfAoKIyMgMy4g6KOF5rOV77yI55So5oi35L6n77yJCgotIOW4guWcuumHjOaQnCAqKkNvc3QgbWV0ZXIqKiAvIGBkc2gtY29zdC1nYXVnZWDvvJsKLSDmiJblnKggRFNIIOmHjOiuqSBhZ2VudCDnlKggYHBsdWdpbl9tYW5hZ2VyYCDnmoQgYGluc3RhbGxfYnVuZGxlYCDmjIflkJEKICBgZ2l0K2h0dHBzOi8vZ2l0aHViLmNvbS9Sb2xhbmRzZW5zZWkvZHNoLWNvc3QtZ2F1Z2UuZ2l0YO+8mwotIOaIluWFi+mahuWIsOacrOWcsOWQjiAqKuiuvue9riDihpIg5o+S5Lu2IOKGkiDmt7vliqDmj5Lku7YqKiDpgInnm67lvZXjgII=
+# 上架到 DSH 插件市场 · Submitting to the DSH plugin market
+
+市场列表来自精选仓库 [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)，
+`dsh-market` 与 [awesome-dsh-plugin.com](https://awesome-dsh-plugin.com) 都按它收录。上架 = 往那个仓库提一个 PR，**只加一个文件**。
+
+## 1. 提 PR（唯一需要人工的一步）
+
+1. Fork [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)。
+2. 把本目录的 `Rolandsensei__dsh-cost-gauge.yml` 放到 `data/plugins/Rolandsensei__dsh-cost-gauge.yml`
+   （文件名必须是 `<owner>__<repo>.yml`，路径是 `data/plugins/`）。
+3. 提 PR，正文用下面的模板。
+
+> ⚠️ 该仓库要求**仓库创建满 1 天**才会合并，所以仓库刚建好时 PR 会被挂住，第二天再提（或提了等）。
+
+### PR 正文模板
+
+```markdown
+- [x] I added one file at `data/plugins/Rolandsensei__dsh-cost-gauge.yml`
+- [x] My repo's `package.json` declares `dsh.bundle`
+- [x] My repo is at least 1 day old
+- [x] `category` is `usage`
+- [x] Description states what the plugin does
+- [x] My repo has the `dsh-plugin` topic
+
+### What it does
+
+Adds a live spend line under the message composer in DeepSeek Harness: the next request's
+estimated cost, the current turn's spend, and the session total, priced in CNY with the
+DeepSeek peak/off-peak tariff.
+
+Cost is folded from provider-reported token usage in the durable session log, so completed
+requests are exact and replay identically after resume or fork. The plugin makes no network
+requests and reads no credentials. Granularity is one model request; the session figure covers
+that session's own requests only.
+
+Zero runtime dependencies, no build step.
+```
+
+## 2. 仓库要求自查
+
+| 要求 | 状态 |
+| --- | --- |
+| `package.json` 声明 `dsh.bundle` | ✅ `cordis.patch.yml` |
+| 仓库话题 `dsh-plugin` | ⬜ 建仓后在仓库首页 About 里加 |
+| 仓库满 1 天 | ⬜ 建仓当天不算 |
+| `category` 合法 | ✅ `usage` |
+| 描述只讲功能 | ✅ 见 yml |
+| 截图（可选） | ⬜ 仓库根放 `screenshots.json` 列图片路径即可，不必再提 PR |
+| npm 发布（可选） | ⬜ 需 npm 账号；不发布也能从 GitHub 装 |
+
+## 3. 装法（用户侧）
+
+- 市场里搜 **Cost meter** / `dsh-cost-gauge`；
+- 或在 DSH 里让 agent 用 `plugin_manager` 的 `install_bundle` 指向
+  `git+https://github.com/Rolandsensei/dsh-cost-gauge.git`；
+- 或克隆到本地后 **设置 → 插件 → 添加插件** 选目录。

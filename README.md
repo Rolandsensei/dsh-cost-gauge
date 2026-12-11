@@ -1,1 +1,120 @@
-IyBkc2gtY29zdC1nYXVnZSDCtyDoirHotLnpop3luqborqEKClshW25wbV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9ucG0vdi9kc2gtY29zdC1nYXVnZSldKGh0dHBzOi8vd3d3Lm5wbWpzLmNvbS9wYWNrYWdlL2RzaC1jb3N0LWdhdWdlKQpbIVtsaWNlbnNlXShodHRwczovL2ltZy5zaGllbGRzLmlvL2dpdGh1Yi9saWNlbnNlL1JvbGFuZHNlbnNlaS9kc2gtY29zdC1nYXVnZSldKGh0dHBzOi8vZ2l0aHViLmNvbS9Sb2xhbmRzZW5zZWkvZHNoLWNvc3QtZ2F1Z2UvYmxvYi9tYWluL0xJQ0VOU0UpCgo+IOWMheWQjeS4juS7k+W6k+WQjeaYryAqKmRzaC1jb3N0LWdhdWdlKirvvIzmj5Lku7bmmL7npLrlkI3mmK/jgIzoirHotLnpop3luqborqHjgI3vvIhDb3N0IGdhdWdl77yJ44CCCgrnu5kgRGVlcFNlZWsgSGFybmVzcyDnmoTovpPlhaXmoYbliqDkuIDooYzlrp7ml7boirHotLnvvJoqKuS4i+asoSoq6K+35rGC6aKE6K6h6KaB6Iqx5aSa5bCR44CBKirmnKzova4qKuW3sue7j+iKseS6huWkmuWwkeOAgSoq5pys5Lya6K+dKirntK/orqHoirHkuoblpJrlsJHvvIzmjInkurrmsJHluIHlkowgRGVlcFNlZWsg5bOw6LC35Lu36K6h44CCCgpgYGAK5LiL5qyhIOKJiMKlMC4wNDYgwrcg5pys6L2uIMKlMC4wMTMyKyDCtyDkvJror50gwqUwLjIxMzQKYGBgCgo+IOS9jee9ru+8mua2iOaBr+i+k+WFpeahhuWNoeeJh+ato+S4i+aWuemCo+S4gOihjO+8jOe0p+aMqOWcqOS4iuS4i+aWh+WNoOeUqOeOr+eahOWPs+i+ueOAguacq+WwvueahCBgK2Ag6KGo56S66L+Y5pyJ5LiA5qyh6K+35rGC5q2j5Zyo6aOe44CB5bCa5pyq6K6h6LS544CCCgotLS0KCiMjIOS4uuS7gOS5iOmcgOimgeWugwoKRGVlcFNlZWsg55qEIEFQSSDmmK8qKuWzsOiwt+WumuS7tyoq77yI5YyX5Lqs5pe26Ze05bel5L2c5pelIDnigJMxMuOAgTE04oCTMTgg5Li66auY5bOw77yM5Lu35qC85Li656m66Zey5pe25q6155qEIDIg5YCN77yJ77yM6ICM6ZW/5Lya6K+d6YeM57ud5aSn6YOo5YiG5o+Q56S66K+N5pivKirnvJPlrZjlkb3kuK0qKu+8iOS7t+agvOaYr+acquWRveS4reeahCAxLzMw77yJ44CC6L+Z5Lik5Liq5LmY5pWw5Y+g5Zyo5LiA6LW377yM5ZCM5LiA5Liq5pON5L2c5Zyo5LiN5ZCM5pe25q6144CB5LiN5ZCM5Lya6K+d6Zi25q6155qE55yf5a6e6Iqx6LS56IO95beu5Y2B5YCN5Lul5LiK4oCU4oCU5Y+q55yL5L2Z6aKd5Y+Y5Yqo5piv55yL5LiN5Ye65p2l55qE44CCCgrov5nkuIDooYzmiorkuInku7bkuovmlL7lnKjkvaDmr4/mrKHmiZPlrZfnmoTop4bnur/ojIPlm7TlhoXvvJoqKuWPkeWHuuWOu+i/meS4gOS4i+Wkp+amguWkmuWwkemSsSoq44CBKirov5nkuIDova7lt7Lnu4/oirHkuoblpJrlsJEqKuOAgSoq6L+Z5Liq5Lya6K+d57Sv6K6h5aSa5bCRKirjgIIKCiMjIOS4ieS4quaVsOWtl+eahOWPo+W+hAoKfCDkvY3nva4gfCDlkKvkuYkgfCDnsr7luqYgfAp8IC0tLSB8IC0tLSB8IC0tLSB8CnwgKirkuIvmrKEqKiB8IOS4i+S4gOasoeivt+axgumihOiuoeiKsei0uSA9IOS4i+S4gOasoeivt+axgueahOaPkOekuuivjSB0b2tlbiDDlyDlvZPliY3ml7bmrrXljZXku7fvvIjmjInmnKzkvJror53lrp7mtYvnvJPlrZjlkb3kuK3njofliqDmnYPvvIkrIOmihOiuoei+k+WHuiB8ICoq5Lyw6K6hKirvvJrluKYgYOKJiGDvvIzlj6rkv53nlZnkuKTkvY3mnInmlYjmlbDlrZcgfAp8ICoq5pys6L2uKiogfCDlvZPliY3ov5nkuIDova7nnJ/mraPoirHmjonnmoTpkrHvvJvor7fmsYLov5vooYzkuK3ml7bluKYgYCtgIHwgKirnsr7noa4qKu+8muS4gOWFg+S7peS4i+WbuuWumiA0IOS9jeWwj+aVsCB8CnwgKirkvJror50qKiB8IOacrOS8muivnee0r+iuoSB8IOWQjOS4iiB8CgotICoq5bey6Iqx5piv57K+56Gu5YC8KirvvJpIb3N0IOerr+azqOWGjOS4gOS4qiBgY29zdE1ldGVyYCDkvJror53mipXlvbHvvIzlj6rmipjlj6DmjIHkuYXkvJror53ml6Xlv5fph4znmoQgYHR1cm4vc3RhcnRg44CBYHN0ZXAvc3RhcnRg44CBYHN0ZXAvZW5kYOOAgWByZXF1ZXN0L2NvbnRleHRg44CBYGFzc2lzdGFudC9tZXNzYWdlYO+8jOaMiea2iOaBr+aQuuW4pueahOecn+WuniB0b2tlbiDnlKjph4/vvIjmnKrlkb3kuK3ovpPlhaUgLyDnvJPlrZjlhpnlhaUgLyDnvJPlrZjlkb3kuK0gLyDovpPlh7rvvInpgJDmrKHor7fmsYLorqHku7fjgILmr4/mrKHor7fmsYLnlKjlroMqKuWujOaIkOmCo+S4gOWIuyoq55qE5pe25q615Lu377yM6YeR6aKd5LulIDFlLTgg5YWD5pW05pWw5Y2V5L2N57Sv5Yqg44CC5oGi5aSN5Lya6K+d44CBZm9ya+OAgeWGt+WQr+WKqOmHjeeul+eahOe7k+aenOS4gOiHtOOAggotICoq6aKE5rWL5Lya6Ieq5oiR5qCh5YeGKirvvJrmj5DnpLror43ljZXku7fmjInmnKzkvJror53lrp7mtYvnmoTnvJPlrZjlkb3kuK3njofliqDmnYPvvJvpooTorqHovpPlh7rlnKjmnKzkvJror53mnIkgMyDmrKHku6XkuIror7fmsYLlkI7nlKgqKuWunua1i+W5s+Wdh+i+k+WHuioq77yM5ZCm5YiZ55SoIGBlc3RpbWF0ZU91dHB1dFRva2Vuc2DvvIjpu5jorqQgMTIwMO+8ieOAggotICoq57KS5bqm5piv5LiA5qyh5qih5Z6L6K+35rGCKirvvJrnlKjph4/nlLEgcHJvdmlkZXIg5Zyo6K+35rGC5a6M5oiQ5ZCO5LiK5oql77yM5rWB5byP6L6T5Ye65pyf6Ze06L+Z5LiA6KGM5LiN5Lya5Y+Y4oCU4oCU6L+Z5LiN5piv5o+S5Lu25YG35oeS77yM5piv5pWw5o2u5rqQ55qE5LiK6ZmQ44CCCi0gKirmgqzlgZwqKu+8iGBjdXJzb3I6IGhlbHBg77yJ55yL5piO57uG77ya5LiL5qyh6K+35rGC6aKE6K6h44CB5pys5Lya6K+d5bey6Iqx44CB5pys6L2u5bey6Iqx44CB5LiK5qyh6K+35rGC44CB6K+35rGC5qyh5pWw44CB5Lya6K+dIHRva2Vu77yI6L6T5YWlIC8g57yT5a2YIC8g6L6T5Ye677yJ44CB5Lyw566X55So55qE57yT5a2Y5ZG95Lit546H44CB6L+b6KGM5Lit5o+Q56S644CB5b2T5YmN5pe25q6144CCCgojIyDkvJror53nmoTlj6PlvoQKCuOAjOS8muivneOAjeWPque7n+iuoSoq6L+Z5Liq5Lya6K+d6Ieq5bexKirnmoTmqKHlnovor7fmsYLjgILlrZDku6PnkIbjgIFgd29ya2Zsb3dgIOmHjOeahCBgYWdlbnQoKWAg5ZCE6Ieq5piv54us56uL5Lya6K+d44CB54us56uL5pel5b+X77yM5LiN6K6h5YWl6L+Z6YeM4oCU4oCU5aSaIEFnZW50IOS8muivneeci+WIsOeahOS8muivnemHkemineaYr+S4gOS4quS4i+eVjOOAggoKIyMg6K6h5Lu3CgrlhoXnva4gRGVlcFNlZWsg5Lu355uu77yI5Lq65rCR5biBIC8g55m+5LiHIHRva2Vu77yMYFvpl7Lml7bku7csIOmrmOWzsOS7t11g77yJ77yaCgp8IOaooeWeiyB8IOe8k+WtmOWRveS4rSB8IOacquWRveS4rei+k+WFpSB8IOi+k+WHuiB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKfCBkZWVwc2Vlay12NC1wcm8gfCAwLjE1IC8gMC4zIHwgNC41IC8gOSB8IDEzLjUgLyAyNyB8CnwgZGVlcHNlZWstdjQtZmxhc2jjgIFkZWVwc2Vlay1mbGFzaOOAgeWFtuWugyB8IDAuMDIgLyAwLjA0IHwgMSAvIDIgfCA0IC8gOCB8CgpgaW5wdXRUb2tlbnNg77yI5pyq5ZG95Lit6L6T5YWl77yJ5LiOIGBjYWNoZVdyaXRlVG9rZW5zYO+8iOWGmee8k+WtmO+8iemDveaMieacquWRveS4reS7t+iuoei0ue+8jOS9huWIhuW8gOiusOi0pu+8jOWQiOiuoeS4jeS8mumHjeWkjeOAggoK6auY5bOw5pe25q615Li6KirljJfkuqzml7bpl7Tlt6XkvZzml6UqKiAwOTowMOKAkzEyOjAw44CBMTQ6MDDigJMxODowMO+8m+WRqOacq+OAgeazleWumuiKguWBh+aXpeWFqOWkqeaMiemXsuaXtuS7t+OAguazleWumuiKguWBh+aXpeihqOWGhee9riAyMDI2IOW5tO+8jOaWsOS4gOW5tOWFrOW4g+WQjuWPr+eUqCBgY29uZmlnLmhvbGlkYXlzYCDopobnm5bjgIIKCiMjIOWuieijhQoKMS4gKirmj5Lku7bluILlnLoqKu+8iFtkc2gtbWFya2V0XShodHRwczovL2dpdGh1Yi5jb20vZHNoLW1hcmtldC9kc2gtbWFya2V0KSAvIERTSCDoh6rluKbjgIzmj5Lku7Yg4oaSIOWPkeeOsOOAje+8ie+8muaQnOe0oiAqKkNvc3QgZ2F1Z2UqKu+8iOaIliBgZHNoLWNvc3QtZ2F1Z2Vg77yJ77yM5LiA6ZSu5a6J6KOF44CCCjIuICoqbnBtKirvvJpgZHNoLWNvc3QtZ2F1Z2Vg77yI6aKE5p6E5bu677yM5LiN6ZyA6KaBIGBhbGxvd0J1aWxkc2Ag5o6I5p2D77yJ44CCCjMuICoq6aKE5p6E5bu65YyFKirvvJrnm7TmjqXoo4UgW3YxLjAuMCBSZWxlYXNlXShodHRwczovL2dpdGh1Yi5jb20vUm9sYW5kc2Vuc2VpL2RzaC1jb3N0LWdhdWdlL3JlbGVhc2VzL2xhdGVzdC9kb3dubG9hZC9kc2gtY29zdC1nYXVnZS50Z3opIOmHjOeahCBgZHNoLWNvc3QtZ2F1Z2UudGd6YOOAggo0LiAqKuaJi+WKqCoq77ya5oqK5pys5LuT5bqT5YWL6ZqG5Yiw5pys5Zyw77yM5ZyoICoq6K6+572uIOKGkiDmj5Lku7Yg4oaSIOa3u+WKoOaPkuS7tioqIOmAieaLqeivpeebruW9le+8m+aIluiuqSBhZ2VudCDnlKggYHBsdWdpbl9tYW5hZ2VyYCDnmoQgYGluc3RhbGxfYnVuZGxlYCDmjIflkJHor6Xnu53lr7nnm67lvZXjgIIKNS4g6KOF5a6MKirliLfmlrDpobXpnaIqKu+8jOaJk+W8gOS7u+aEj+S8muivneWNs+WPr+eci+WIsOi/meS4gOihjO+8iOW3suacieeUqOmHj+eahOS8muivneS8muebtOaOpeaYvuekuue0r+iuoeWAvO+8ieOAggoK5LiN6ZyA6KaB5p6E5bu677ya5LuT5bqT6YeM5bCx5piv5Yqg6L295Zmo55u05o6l6K+755qEIEVTTSDmupDnoIHvvIzmsqHmnInkvp3otZbjgIHmsqHmnInlronoo4XohJrmnKzjgIIKCiMjIOmFjee9rgoK5ZyoIHByb2ZpbGUg55qEIGBjb3JkaXMucGF0Y2gueW1sYCDph4znu5kgYGNvc3QtZ2F1Z2VgIOi/meS4gOihjOWKoCBgY29uZmlnYO+8iOS4jeWGmeWwseeUqOWGhee9ruWAvO+8ie+8mgoKYGBgeWFtbAotIGlkOiBjb3N0LWdhdWdlCiAgbmFtZTogZHNoLWNvc3QtZ2F1Z2UKICBjb25maWc6CiAgICBjdXJyZW5jeTogJ8KlJwogICAgZXN0aW1hdGVPdXRwdXRUb2tlbnM6IDEyMDAgICAgICAgICMg5qC35pys5LiN6LazIDMg5qyh5pe255qE6aKE6K6h6L6T5Ye6IHRva2VuIOaVsAogICAgbW9kZWxzOiAgICAgICAgICAgICAgICAgICAgICAgICAgICAjIENOWSAvIOeZvuS4hyB0b2tlbu+8jFvpl7Lml7bku7csIOmrmOWzsOS7t10KICAgICAgZGVlcHNlZWstdjQtcHJvOiB7IGhpdDogWzAuMTUsIDAuM10sIG1pc3M6IFs0LjUsIDldLCBvdXQ6IFsxMy41LCAyN10gfQogICAgICBfZGVmYXVsdDogeyBoaXQ6IFswLjAyLCAwLjA0XSwgbWlzczogWzEsIDJdLCBvdXQ6IFs0LCA4XSB9CiAgICBwZWFrSG91cnM6IFtbOSwgMTJdLCBbMTQsIDE4XV0gICAgICMg5YyX5Lqs5pe26Ze05pW054K55Yy66Ze077yM5bem6Zet5Y+z5byACiAgICB3ZWVrZW5kVmFsbGV5OiB0cnVlICAgICAgICAgICAgICAgICMg5ZGo5pyr5YWo5aSp6Zey5pe25Lu3CiAgICBob2xpZGF5czogWycyMDI2LTEwLTAxJ10gICAgICAgICAgICMg5YWo5aSp6Zey5pe25Lu355qE5pel5pyfCmBgYAoK5qih5Z6L5oyJ5a2Q5Liy5Yy56YWN77yI5pyA6ZW/5ZG95Lit5LyY5YWI77yJ77yaYGRlZXBzZWVrLXY0LjEtZmxhc2gtMTAxN2DjgIFgZGVlcHNlZWstdjQuMS1wcm8tMjAyNjEyMDFgIOi/meexu+W4pueJiOacrOWQjue8gOeahOi3r+eUsSBpZCDkvJrmjIkgYGZsYXNoYCAvIGBwcm9gIOW9kuWIsOWvueW6lOaho++8jOS4jeS8muaOiei/m+m7mOiupOaho+OAguWPluS4jeWIsOW9k+WJjei3r+eUseaooeWei+aXtuOAjOS4i+asoeOAjeaYvuekuiBg4oCUYO+8jOiAjOS4jeaYr+eMnOS4gOS4quacgOS+v+WunOeahOaho+OAggoKIyMg5bey55+l6ZmQ5Yi2CgotIOeUqOmHj+WPquadpeiHqiBwcm92aWRlciDkuIrmiqXvvIwqKua1geW8j+acn+mXtOayoeacieS4remXtOaVsOWtlyoq44CCCi0g44CM5Lya6K+d44CN5LiN5ZCr5a2Q5Luj55CG5LiOIHdvcmtmbG93IOWtkCBhZ2VudCDnmoToirHotLnjgIIKLSDlhoXnva7ku7fnm67mmK8gRGVlcFNlZWsg5a6Y5pa55YWs5byA5Lu377yMKirlrpjmlrnosIPku7flkI7pnIDopoHmm7TmlrAqKu+8iOaIlueUqCBgY29uZmlnLm1vZGVsc2Ag6KaG55uW77yJ44CCCi0g5rOV5a6a6IqC5YGH5pel6KGo5Y+q6KaG55uWIDIwMjYg5bm077yM5LmL5ZCO6ZyA6KaB6KGlIGBjb25maWcuaG9saWRheXNg44CCCi0g6L+Z5pivKirlj4LogIPlgLwqKu+8jOS4jeaYr+i0puWNle+8muWunumZheaJo+i0ueS7pSBEZWVwU2VlayDmjqfliLblj7DkuLrlh4bjgIIKCiMjIOWunueOsAoKLSBIb3N0IOWNiu+8iGBpbmRleC5qc2DvvInvvJrlnKggYGN0eC5zZXNzaW9uUHJvamVjdGlvbnNgIOS4iuazqOWGjCBgY29zdE1ldGVyYCDmipXlvbHvvIznuq/lh73mlbDmipjlj6Dml6Xlv5fvvIxgc3RhdGVWZXJzaW9uOiAyYO+8jGB3aXJlLnN1bW1hcnk6IGZhbHNlYO+8iOS4jei/m+S8muivneWIl+ihqOaRmOimge+8ieOAggotIENsaWVudCDljYrvvIhgY2xpZW50LmpzYO+8ie+8muWcqCBgY29udmVyc2F0aW9uLmNvbXBvc2VyLmRvY2tgIOaPkuanveazqOWGjOS4gOihjO+8jOmAmui/hyBgdXNlUHJvamVjdGlvbignY29zdE1ldGVyJylgIOS4jiBgdXNlUHJvamVjdGlvbignY29udGV4dFByZXNzdXJlJylgIOivu+WAvO+8jOagt+W8j+WPqueUqOS4u+mimCB0b2tlbu+8jOaWh+ahiOi1sCBgY3R4LmxvY2FsZWDjgIIKLSDpm7bov5DooYzml7bkvp3otZbvvIzkuI0gaW1wb3J0IOS7u+S9lSBgQGRlZXBzZWVrLWFpLypgIOWMheOAggoKLS0tCgojIyBFbmdsaXNoCgpBIGxpdmUgc3BlbmQgbGluZSBmb3IgdGhlIERlZXBTZWVrIEhhcm5lc3MgY29tcG9zZXI6IHdoYXQgdGhlICoqbmV4dCoqIHJlcXVlc3QgaXMgbGlrZWx5IHRvIGNvc3QsIHdoYXQgdGhlICoqY3VycmVudCB0dXJuKiogaGFzIHNwZW50LCBhbmQgdGhlICoqc2Vzc2lvbioqIHRvdGFsLCBwcmljZWQgaW4gQ05ZIHdpdGggRGVlcFNlZWsncyBwZWFrL29mZi1wZWFrICjls7DosLcpIHRhcmlmZi4KCmBgYApOZXh0IOKJiMKlMC4wNDYgwrcgVHVybiDCpTAuMDEzMisgwrcgU2Vzc2lvbiDCpTAuMjEzNApgYGAKCkl0IHNpdHMgcmlnaHQgdW5kZXIgdGhlIGNvbXBvc2VyIGNhcmQsIGJlc2lkZSB0aGUgY29udGV4dC1vY2N1cGFuY3kgcmluZzsgYSB0cmFpbGluZyBgK2AgbWVhbnMgYSByZXF1ZXN0IGlzIGluIGZsaWdodCBhbmQgbm90IGJpbGxlZCB5ZXQuCgotICoqU3BlbnQgaXMgZXhhY3QuKiogQSBgY29zdE1ldGVyYCBzZXNzaW9uIHByb2plY3Rpb24gZm9sZHMgb25seSBkdXJhYmxlIGV2ZW50cyAoYHR1cm4vc3RhcnRgLCBgc3RlcC9zdGFydGAsIGBzdGVwL2VuZGAsIGByZXF1ZXN0L2NvbnRleHRgLCBgYXNzaXN0YW50L21lc3NhZ2VgKSBhbmQgcHJpY2VzIGVhY2ggcmVxdWVzdCBmcm9tIHByb3ZpZGVyLXJlcG9ydGVkIHRva2VuIHVzYWdlIGF0IHRoZSB0YXJpZmYgaW4gZm9yY2Ugd2hlbiB0aGF0IHJlcXVlc3QgY29tcGxldGVkLiBJbnRlZ2VyIDFlLTgtQ05ZIHVuaXRzLCByZXBsYXlhYmxlIGFjcm9zcyByZXN1bWUsIGZvcmsgYW5kIGNvbGQgcmVzdG9yZS4KLSAqKlRoZSBlc3RpbWF0ZSBpcyBhbiBlc3RpbWF0ZS4qKiBQcm9tcHQgdG9rZW5zIGNvbWUgZnJvbSB0aGUga2VybmVsJ3MgYGNvbnRleHRQcmVzc3VyZWAgcHJvamVjdGlvbiwgd2VpZ2h0ZWQgYnkgdGhpcyBzZXNzaW9uJ3MgbWVhc3VyZWQgY2FjaGUtaGl0IHJhdGU7IGV4cGVjdGVkIG91dHB1dCB1c2VzIHRoZSBvYnNlcnZlZCBhdmVyYWdlIG9uY2UgdGhyZWUgcmVxdWVzdHMgZXhpc3QsIG90aGVyd2lzZSBgZXN0aW1hdGVPdXRwdXRUb2tlbnNgLiBJdCBpcyBwcmludGVkIHdpdGggYOKJiGAgYW5kIHR3byBzaWduaWZpY2FudCBkaWdpdHMuCi0gKipHcmFudWxhcml0eSBpcyBvbmUgbW9kZWwgcmVxdWVzdCoqIOKAlCB1c2FnZSBvbmx5IGV4aXN0cyBhZnRlciBhIHJlc3BvbnNlIGNvbXBsZXRlcywgc28gdGhlIGxpbmUgZG9lcyBub3QgbW92ZSB3aGlsZSB0b2tlbnMgc3RyZWFtLgotICoqU2Vzc2lvbiBzY29wZSoqIGlzIHRoaXMgc2Vzc2lvbidzIG93biBtb2RlbCByZXF1ZXN0czsgc3ViYWdlbnRzIGtlZXAgdGhlaXIgb3duIGxvZ3MgYW5kIGFyZSBub3QgaW5jbHVkZWQuCi0gKipUYXJpZmY6KiogQ05ZIHBlciBtaWxsaW9uIHRva2VucywgYFtvZmYtcGVhaywgcGVha11gLiBQZWFrIGlzIEJlaWppbmctdGltZSB3ZWVrZGF5IDA5OjAw4oCTMTI6MDAgYW5kIDE0OjAw4oCTMTg6MDA7IHdlZWtlbmRzIGFuZCBDaGluYSBwdWJsaWMgaG9saWRheXMgc3RheSBvZmYtcGVhay4gT2ZmLXBlYWsgYC9gIHBlYWs6IHY0LXBybyBjYWNoZSBoaXQgMC4xNS8wLjMsIG1pc3MgNC41LzksIG91dHB1dCAxMy41LzI3OyB2NC1mbGFzaCBhbmQgb3RoZXJzIDAuMDIvMC4wNCwgMS8yLCA0LzguIFJvdXRlIGlkcyB3aXRoIGJ1aWxkIG9yIHBvaW50IHN1ZmZpeGVzIChgZGVlcHNlZWstdjQuMS1mbGFzaC0xMDE3YCwgYGRlZXBzZWVrLXY0LjEtcHJvLeKApmApIHJlc29sdmUgYnkgdGhlaXIgYGZsYXNoYCAvIGBwcm9gIGZhbWlseSBrZXl3b3JkLCBsb25nZXN0IG1hdGNoIGZpcnN0LiBQcmljZXMsIGN1cnJlbmN5LCBwZWFrIHdpbmRvd3MgYW5kIHRoZSBhc3N1bWVkIG91dHB1dCBsZW5ndGggYXJlIGNvbmZpZ3VyYWJsZSBpbiBgY29yZGlzLnBhdGNoLnltbGA7IHRoZSBidWlsdC1pbiBob2xpZGF5IHRhYmxlIGNvdmVycyAyMDI2LgoKSW5zdGFsbCBmcm9tIHRoZSBwbHVnaW4gbWFya2V0IChzZWFyY2ggKipDb3N0IGdhdWdlKiopLCBmcm9tIG5wbSAoYGRzaC1jb3N0LWdhdWdlYCksIGZyb20gdGhlIHJlbGVhc2UgdGFyYmFsbCwgb3IgcG9pbnQgKipTZXR0aW5ncyDihpIgUGx1Z2lucyDihpIgQWRkIHBsdWdpbioqIGF0IHRoaXMgZGlyZWN0b3J5LiBObyBidWlsZCBzdGVwIGFuZCBubyBydW50aW1lIGRlcGVuZGVuY2llcy4gUmVmcmVzaCB0aGUgcGFnZSBhZnRlciBpbnN0YWxsaW5nLgoKIyMgTGljZW5zZQoKTUlU
+# dsh-cost-gauge · 花费额度计
+
+[![npm](https://img.shields.io/npm/v/dsh-cost-gauge)](https://www.npmjs.com/package/dsh-cost-gauge)
+[![license](https://img.shields.io/github/license/Rolandsensei/dsh-cost-gauge)](https://github.com/Rolandsensei/dsh-cost-gauge/blob/main/LICENSE)
+
+> 包名与仓库名是 **dsh-cost-gauge**，插件显示名是「花费额度计」（Cost gauge）。
+
+给 DeepSeek Harness 的输入框加一行实时花费：**下次**请求预计要花多少、**本轮**已经花了多少、**本会话**累计花了多少，按人民币和 DeepSeek 峰谷价计。
+
+```
+下次 ≈¥0.046 · 本轮 ¥0.0132+ · 会话 ¥0.2134
+```
+
+> 位置：消息输入框卡片正下方那一行，紧挨在上下文占用环的右边。末尾的 `+` 表示还有一次请求正在飞、尚未计费。
+
+---
+
+## 为什么需要它
+
+DeepSeek 的 API 是**峰谷定价**（北京时间工作日 9–12、14–18 为高峰，价格为空闲时段的 2 倍），而长会话里绝大部分提示词是**缓存命中**（价格是未命中的 1/30）。这两个乘数叠在一起，同一个操作在不同时段、不同会话阶段的真实花费能差十倍以上——只看余额变动是看不出来的。
+
+这一行把三件事放在你每次打字的视线范围内：**发出去这一下大概多少钱**、**这一轮已经花了多少**、**这个会话累计多少**。
+
+## 三个数字的口径
+
+| 位置 | 含义 | 精度 |
+| --- | --- | --- |
+| **下次** | 下一次请求预计花费 = 下一次请求的提示词 token × 当前时段单价（按本会话实测缓存命中率加权）+ 预计输出 | **估计**：带 `≈`，只保留两位有效数字 |
+| **本轮** | 当前这一轮真正花掉的钱；请求进行中时带 `+` | **精确**：一元以下固定 4 位小数 |
+| **会话** | 本会话累计 | 同上 |
+
+- **已花是精确值**：Host 端注册一个 `costMeter` 会话投影，只折叠持久会话日志里的 `turn/start`、`step/start`、`step/end`、`request/context`、`assistant/message`，按消息携带的真实 token 用量（未命中输入 / 缓存写入 / 缓存命中 / 输出）逐次请求计价。每次请求用它**完成那一刻**的时段价，金额以 1e-8 元整数单位累加。恢复会话、fork、冷启动重算的结果一致。
+- **预测会自我校准**：提示词单价按本会话实测的缓存命中率加权；预计输出在本会话有 3 次以上请求后用**实测平均输出**，否则用 `estimateOutputTokens`（默认 1200）。
+- **粒度是一次模型请求**：用量由 provider 在请求完成后上报，流式输出期间这一行不会变——这不是插件偷懒，是数据源的上限。
+- **悬停**（`cursor: help`）看明细：下次请求预计、本会话已花、本轮已花、上次请求、请求次数、会话 token（输入 / 缓存 / 输出）、估算用的缓存命中率、进行中提示、当前时段。
+
+## 会话的口径
+
+「会话」只统计**这个会话自己**的模型请求。子代理、`workflow` 里的 `agent()` 各自是独立会话、独立日志，不计入这里——多 Agent 会话看到的会话金额是一个下界。
+
+## 计价
+
+内置 DeepSeek 价目（人民币 / 百万 token，`[闲时价, 高峰价]`）：
+
+| 模型 | 缓存命中 | 未命中输入 | 输出 |
+| --- | --- | --- | --- |
+| deepseek-v4-pro | 0.15 / 0.3 | 4.5 / 9 | 13.5 / 27 |
+| deepseek-v4-flash、deepseek-flash、其它 | 0.02 / 0.04 | 1 / 2 | 4 / 8 |
+
+`inputTokens`（未命中输入）与 `cacheWriteTokens`（写缓存）都按未命中价计费，但分开记账，合计不会重复。
+
+高峰时段为**北京时间工作日** 09:00–12:00、14:00–18:00；周末、法定节假日全天按闲时价。法定节假日表内置 2026 年，新一年公布后可用 `config.holidays` 覆盖。
+
+## 安装
+
+1. **插件市场**（[dsh-market](https://github.com/dsh-market/dsh-market) / DSH 自带「插件 → 发现」）：搜索 **Cost gauge**（或 `dsh-cost-gauge`），一键安装。
+2. **npm**：`dsh-cost-gauge`（预构建，不需要 `allowBuilds` 授权）。
+3. **预构建包**：直接装 [v1.0.0 Release](https://github.com/Rolandsensei/dsh-cost-gauge/releases/latest/download/dsh-cost-gauge.tgz) 里的 `dsh-cost-gauge.tgz`。
+4. **手动**：把本仓库克隆到本地，在 **设置 → 插件 → 添加插件** 选择该目录；或让 agent 用 `plugin_manager` 的 `install_bundle` 指向该绝对目录。
+5. 装完**刷新页面**，打开任意会话即可看到这一行（已有用量的会话会直接显示累计值）。
+
+不需要构建：仓库里就是加载器直接读的 ESM 源码，没有依赖、没有安装脚本。
+
+## 配置
+
+在 profile 的 `cordis.patch.yml` 里给 `cost-gauge` 这一行加 `config`（不写就用内置值）：
+
+```yaml
+- id: cost-gauge
+  name: dsh-cost-gauge
+  config:
+    currency: '¥'
+    estimateOutputTokens: 1200        # 样本不足 3 次时的预计输出 token 数
+    models:                            # CNY / 百万 token，[闲时价, 高峰价]
+      deepseek-v4-pro: { hit: [0.15, 0.3], miss: [4.5, 9], out: [13.5, 27] }
+      _default: { hit: [0.02, 0.04], miss: [1, 2], out: [4, 8] }
+    peakHours: [[9, 12], [14, 18]]     # 北京时间整点区间，左闭右开
+    weekendValley: true                # 周末全天闲时价
+    holidays: ['2026-10-01']           # 全天闲时价的日期
+```
+
+模型按子串匹配（最长命中优先）：`deepseek-v4.1-flash-1017`、`deepseek-v4.1-pro-20261201` 这类带版本后缀的路由 id 会按 `flash` / `pro` 归到对应档，不会掉进默认档。取不到当前路由模型时「下次」显示 `—`，而不是猜一个最便宜的档。
+
+## 已知限制
+
+- 用量只来自 provider 上报，**流式期间没有中间数字**。
+- 「会话」不含子代理与 workflow 子 agent 的花费。
+- 内置价目是 DeepSeek 官方公开价，**官方调价后需要更新**（或用 `config.models` 覆盖）。
+- 法定节假日表只覆盖 2026 年，之后需要补 `config.holidays`。
+- 这是**参考值**，不是账单：实际扣费以 DeepSeek 控制台为准。
+
+## 实现
+
+- Host 半（`index.js`）：在 `ctx.sessionProjections` 上注册 `costMeter` 投影，纯函数折叠日志，`stateVersion: 2`，`wire.summary: false`（不进会话列表摘要）。
+- Client 半（`client.js`）：在 `conversation.composer.dock` 插槽注册一行，通过 `useProjection('costMeter')` 与 `useProjection('contextPressure')` 读值，样式只用主题 token，文案走 `ctx.locale`。
+- 零运行时依赖，不 import 任何 `@deepseek-ai/*` 包。
+
+---
+
+## English
+
+A live spend line for the DeepSeek Harness composer: what the **next** request is likely to cost, what the **current turn** has spent, and the **session** total, priced in CNY with DeepSeek's peak/off-peak (峰谷) tariff.
+
+```
+Next ≈¥0.046 · Turn ¥0.0132+ · Session ¥0.2134
+```
+
+It sits right under the composer card, beside the context-occupancy ring; a trailing `+` means a request is in flight and not billed yet.
+
+- **Spent is exact.** A `costMeter` session projection folds only durable events (`turn/start`, `step/start`, `step/end`, `request/context`, `assistant/message`) and prices each request from provider-reported token usage at the tariff in force when that request completed. Integer 1e-8-CNY units, replayable across resume, fork and cold restore.
+- **The estimate is an estimate.** Prompt tokens come from the kernel's `contextPressure` projection, weighted by this session's measured cache-hit rate; expected output uses the observed average once three requests exist, otherwise `estimateOutputTokens`. It is printed with `≈` and two significant digits.
+- **Granularity is one model request** — usage only exists after a response completes, so the line does not move while tokens stream.
+- **Session scope** is this session's own model requests; subagents keep their own logs and are not included.
+- **Tariff:** CNY per million tokens, `[off-peak, peak]`. Peak is Beijing-time weekday 09:00–12:00 and 14:00–18:00; weekends and China public holidays stay off-peak. Off-peak `/` peak: v4-pro cache hit 0.15/0.3, miss 4.5/9, output 13.5/27; v4-flash and others 0.02/0.04, 1/2, 4/8. Route ids with build or point suffixes (`deepseek-v4.1-flash-1017`, `deepseek-v4.1-pro-…`) resolve by their `flash` / `pro` family keyword, longest match first. Prices, currency, peak windows and the assumed output length are configurable in `cordis.patch.yml`; the built-in holiday table covers 2026.
+
+Install from the plugin market (search **Cost gauge**), from npm (`dsh-cost-gauge`), from the release tarball, or point **Settings → Plugins → Add plugin** at this directory. No build step and no runtime dependencies. Refresh the page after installing.
+
+## License
+
+MIT

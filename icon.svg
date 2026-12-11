@@ -1,1 +1,6 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkNvc3QgbWV0ZXIiPgogIDxwYXRoIGQ9Ik02IDI2IEExMiAxMiAwIDAgMSAzMCAyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQThCM0NDIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTYgMjYgQTEyIDEyIDAgMCAxIDIzLjQ1IDE1LjMxIiBmaWxsPSJub25lIiBzdHJva2U9IiM0RDZCRkUiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjYgTDIxLjQgMTkuMzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRENkJGRSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjE4IiBjeT0iMjYiIHI9IjIiIGZpbGw9IiM0RDZCRkUiLz4KPC9zdmc+
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Cost meter">
+  <path d="M6 26 A12 12 0 0 1 30 26" fill="none" stroke="#A8B3CC" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M6 26 A12 12 0 0 1 23.45 15.31" fill="none" stroke="#4D6BFE" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M18 26 L21.4 19.32" fill="none" stroke="#4D6BFE" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="18" cy="26" r="2" fill="#4D6BFE"/>
+</svg>

@@ -1,1 +1,19 @@
-IyBkc2gtY29zdC1nYXVnZSDigJTigJQg5Zyo6L6T5YWl5qGG5LiL5pa55a6e5pe25pi+56S66aKd5bqm6Iqx6LS544CCCiMKIyDku7fmoLzjgIHluIHnp43jgIHls7DosLfml7bmrrXpg73lj6/nlKggY29uZmlnIOimhueblu+8iENOWSAvIOeZvuS4hyB0b2tlbu+8jFvpl7Lml7bku7csIOmrmOWzsOS7t13vvInvvJoKIwojICAgLSBpbnNlcnQ6CiMgICAgICAgLSBpZDogY29zdC1nYXVnZQojICAgICAgICAgbmFtZTogZHNoLWNvc3QtZ2F1Z2UKIyAgICAgICAgIGNvbmZpZzoKIyAgICAgICAgICAgY3VycmVuY3k6ICfCpScKIyAgICAgICAgICAgZXN0aW1hdGVPdXRwdXRUb2tlbnM6IDEyMDAKIyAgICAgICAgICAgbW9kZWxzOgojICAgICAgICAgICAgIGRlZXBzZWVrLXY0LXBybzogeyBoaXQ6IFswLjE1LCAwLjNdLCBtaXNzOiBbNC41LCA5XSwgb3V0OiBbMTMuNSwgMjddIH0KIyAgICAgICAgICAgICBfZGVmYXVsdDogeyBoaXQ6IFswLjAyLCAwLjA0XSwgbWlzczogWzEsIDJdLCBvdXQ6IFs0LCA4XSB9CiMgICAgICAgICAgIHBlYWtIb3VyczogW1s5LCAxMl0sIFsxNCwgMThdXQojICAgICAgICAgICB3ZWVrZW5kVmFsbGV5OiB0cnVlCiMgICAgICAgICAgIGhvbGlkYXlzOiBbJzIwMjYtMTAtMDEnXQotIGluc2VydDoKICAgIC0gaWQ6IGNvc3QtZ2F1Z2UKICAgICAgbmFtZTogZHNoLWNvc3QtZ2F1Z2U=
+# dsh-cost-gauge —— 在输入框下方实时显示额度花费。
+#
+# 价格、币种、峰谷时段都可用 config 覆盖（CNY / 百万 token，[闲时价, 高峰价]）：
+#
+#   - insert:
+#       - id: cost-gauge
+#         name: dsh-cost-gauge
+#         config:
+#           currency: '¥'
+#           estimateOutputTokens: 1200
+#           models:
+#             deepseek-v4-pro: { hit: [0.15, 0.3], miss: [4.5, 9], out: [13.5, 27] }
+#             _default: { hit: [0.02, 0.04], miss: [1, 2], out: [4, 8] }
+#           peakHours: [[9, 12], [14, 18]]
+#           weekendValley: true
+#           holidays: ['2026-10-01']
+- insert:
+    - id: cost-gauge
+      name: dsh-cost-gauge
