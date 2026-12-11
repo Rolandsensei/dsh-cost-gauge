@@ -1,6 +1,5 @@
 # dsh-cost-gauge · 花费额度计
 
-[![npm](https://img.shields.io/npm/v/dsh-cost-gauge)](https://www.npmjs.com/package/dsh-cost-gauge)
 [![license](https://img.shields.io/github/license/Rolandsensei/dsh-cost-gauge)](https://github.com/Rolandsensei/dsh-cost-gauge/blob/main/LICENSE)
 
 > 包名与仓库名是 **dsh-cost-gauge**，插件显示名是「花费额度计」（Cost gauge）。
@@ -54,7 +53,7 @@ DeepSeek 的 API 是**峰谷定价**（北京时间工作日 9–12、14–18 �
 ## 安装
 
 1. **插件市场**（[dsh-market](https://github.com/dsh-market/dsh-market) / DSH 自带「插件 → 发现」）：搜索 **Cost gauge**（或 `dsh-cost-gauge`），一键安装。
-2. **npm**：`dsh-cost-gauge`（预构建，不需要 `allowBuilds` 授权）。
+2. **npm**：`dsh-cost-gauge`（包已就绪，尚未发布到 npm 公共源；上线前请用下面的预打包）。
 3. **预构建包**：直接装 [v1.0.0 Release](https://github.com/Rolandsensei/dsh-cost-gauge/releases/latest/download/dsh-cost-gauge.tgz) 里的 `dsh-cost-gauge.tgz`。
 4. **手动**：把本仓库克隆到本地，在 **设置 → 插件 → 添加插件** 选择该目录；或让 agent 用 `plugin_manager` 的 `install_bundle` 指向该绝对目录。
 5. 装完**刷新页面**，打开任意会话即可看到这一行（已有用量的会话会直接显示累计值）。
@@ -113,7 +112,7 @@ It sits right under the composer card, beside the context-occupancy ring; a trai
 - **Session scope** is this session's own model requests; subagents keep their own logs and are not included.
 - **Tariff:** CNY per million tokens, `[off-peak, peak]`. Peak is Beijing-time weekday 09:00–12:00 and 14:00–18:00; weekends and China public holidays stay off-peak. Off-peak `/` peak: v4-pro cache hit 0.15/0.3, miss 4.5/9, output 13.5/27; v4-flash and others 0.02/0.04, 1/2, 4/8. Route ids with build or point suffixes (`deepseek-v4.1-flash-1017`, `deepseek-v4.1-pro-…`) resolve by their `flash` / `pro` family keyword, longest match first. Prices, currency, peak windows and the assumed output length are configurable in `cordis.patch.yml`; the built-in holiday table covers 2026.
 
-Install from the plugin market (search **Cost gauge**), from npm (`dsh-cost-gauge`), from the release tarball, or point **Settings → Plugins → Add plugin** at this directory. No build step and no runtime dependencies. Refresh the page after installing.
+Install from the plugin market (search **Cost gauge**), from the release tarball (npm publishing is pending), or point **Settings → Plugins → Add plugin** at this directory. No build step and no runtime dependencies. Refresh the page after installing.
 
 ## License
 
