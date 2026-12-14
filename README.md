@@ -10,7 +10,7 @@
 下次 ≈¥0.046 · 本轮 ¥0.0132+ · 会话 ¥0.2134
 ```
 
-> 位置：消息输入框卡片正下方那一行，紧挨在上下文占用环的右边。末尾的 `+` 表示还有一次请求正在飞、尚未计费。
+> 位置：消息输入框卡片正下方那一行，紧挨在上下文占用环的右边。末尾的 `+` 表示还有一次请求正在飞、尚未计费。**点这一行**（或键盘 Enter / 空格）展开明细面板，Esc 或点面板外关闭。
 
 ---
 
@@ -29,9 +29,22 @@ DeepSeek 的 API 是**峰谷定价**（北京时间工作日 9–12、14–18 �
 | **会话** | 本会话累计 | 同上 |
 
 - **已花是精确值**：Host 端注册一个 `costMeter` 会话投影，只折叠持久会话日志里的 `turn/start`、`step/start`、`step/end`、`request/context`、`assistant/message`，按消息携带的真实 token 用量（未命中输入 / 缓存写入 / 缓存命中 / 输出）逐次请求计价。每次请求用它**完成那一刻**的时段价，金额以 1e-8 元整数单位累加。恢复会话、fork、冷启动重算的结果一致。
-- **预测会自我校准**：提示词单价按本会话实测的缓存命中率加权；预计输出在本会话有 3 次以上请求后用**实测平均输出**，否则用 `estimateOutputTokens`（默认 1200）。
+- **预测会自我校准**：提示词单价按本会话实测的缓存命中率加权；预计输出取最近 5 次请求的**平均输出**（不足 3 次样本时用 `estimateOutputTokens`，默认 1200），所以长回答的会话不会被一个固定常数低估。
 - **粒度是一次模型请求**：用量由 provider 在请求完成后上报，流式输出期间这一行不会变——这不是插件偷懒，是数据源的上限。
-- **悬停**（`cursor: help`）看明细：下次请求预计、本会话已花、本轮已花、上次请求、请求次数、会话 token（输入 / 缓存 / 输出）、估算用的缓存命中率、进行中提示、当前时段。
+- **悬停**仍有精简提示；完整明细点开面板看。
+
+## 明细面板
+
+点这一行展开，面板里的数字都来自同一个投影，不额外请求、不读凭证：
+
+| 区块 | 内容 |
+| --- | --- |
+| 会话累计 | 总花费、请求次数、会话 token 总量；超出预算时变色 |
+| 三个数字 | 下次预计、本轮、上次请求（附所用模型） |
+| Token 用量 | 未命中输入 / 写缓存 / 缓存命中 / 输出四段条形，加一条缓存命中率 |
+| 按模型 | 每个路由的花费与请求数（超过 8 个路由时最便宜的折进 `*`） |
+| 最近请求 | 最近 6 次：完成时刻、模型、花费，高峰时段完成的带 `峰` 标 |
+| 页脚 | 当前时段、距峰谷切换还有多少分钟，以及预算上限 |
 
 ## 会话的口径
 
@@ -50,11 +63,25 @@ DeepSeek 的 API 是**峰谷定价**（北京时间工作日 9–12、14–18 �
 
 高峰时段为**北京时间工作日** 09:00–12:00、14:00–18:00；周末、法定节假日全天按闲时价。法定节假日表内置 2026 年，新一年公布后可用 `config.holidays` 覆盖。
 
+## 自动适配
+
+装了什么模型、什么代理插件都不用改代码，插件自己判断数字可不可信：
+
+| 场景 | 行为 |
+| --- | --- |
+| 路由 id 就是价目表的键（`deepseek-v4-pro`） | `match: exact`，直接按该档计费 |
+| 带版本后缀（`deepseek-v4.1-flash-1017`）或厂商前缀（`vendor/deepseek-v4-pro-0711`） | `match: known` / `family`，按 `flash` / `pro` 家族关键字归到正确档 |
+| 完全不认识的模型 | `match: default`，按默认档计费，**面板明确写出「当前模型不在价目表里，费用按默认档估算」** |
+| 路由 provider 不是内置价目描述的（默认 `deepseek`） | `pricing.foreign`，面板提示「内置价目可能不适用」 |
+| 窗口宽度 < 760px | 自动切成紧凑行（只留「本轮 · 会话」），`display.autoCompact: false` 可关 |
+
+这些判断都在**本地**完成：插件不联网、不读任何其它插件的配置或存储。跨插件"猜"别家的价目会互相污染，也会让账目无法复现，所以这里只做"认得出就精确、认不出就说明白"。
+
 ## 安装
 
 1. **插件市场**（[dsh-market](https://github.com/dsh-market/dsh-market) / DSH 自带「插件 → 发现」）：搜索 **Cost gauge**（或 `dsh-cost-gauge`），一键安装。
 2. **npm**：`dsh-cost-gauge`（包已就绪，尚未发布到 npm 公共源；上线前请用下面的预打包）。
-3. **预构建包**：直接装 [v1.0.0 Release](https://github.com/Rolandsensei/dsh-cost-gauge/releases/latest/download/dsh-cost-gauge.tgz) 里的 `dsh-cost-gauge.tgz`。
+3. **预构建包**：直接装[最新 Release](https://github.com/Rolandsensei/dsh-cost-gauge/releases/latest/download/dsh-cost-gauge.tgz) 里的 `dsh-cost-gauge.tgz`。
 4. **手动**：把本仓库克隆到本地，在 **设置 → 插件 → 添加插件** 选择该目录；或让 agent 用 `plugin_manager` 的 `install_bundle` 指向该绝对目录。
 5. 装完**刷新页面**，打开任意会话即可看到这一行（已有用量的会话会直接显示累计值）。
 
@@ -76,9 +103,17 @@ DeepSeek 的 API 是**峰谷定价**（北京时间工作日 9–12、14–18 �
     peakHours: [[9, 12], [14, 18]]     # 北京时间整点区间，左闭右开
     weekendValley: true                # 周末全天闲时价
     holidays: ['2026-10-01']           # 全天闲时价的日期
+    mode: full                         # full | compact（compact 只留本轮与会话）
+    hideEstimate: false                # 只想看已花的钱时关掉「下次」
+    minSessionCost: 0                  # 会话花费没到这个数时不显示这一行
+    autoCompact: true                  # 窄屏自动切换紧凑行
+    provider: deepseek                 # 内置价目描述的 provider，用于标识异物路由
+    budget:                            # 0 = 不启用；超出时数字变警示色
+      turn: 0.5
+      session: 5
 ```
 
-模型按子串匹配（最长命中优先）：`deepseek-v4.1-flash-1017`、`deepseek-v4.1-pro-20261201` 这类带版本后缀的路由 id 会按 `flash` / `pro` 归到对应档，不会掉进默认档。取不到当前路由模型时「下次」显示 `—`，而不是猜一个最便宜的档。
+模型按子串匹配（最长命中优先），参见上面的「自动适配」。取不到当前路由模型时「下次」显示 `—`，而不是猜一个最便宜的档。
 
 ## 已知限制
 
@@ -90,9 +125,10 @@ DeepSeek 的 API 是**峰谷定价**（北京时间工作日 9–12、14–18 �
 
 ## 实现
 
-- Host 半（`index.js`）：在 `ctx.sessionProjections` 上注册 `costMeter` 投影，纯函数折叠日志，`stateVersion: 2`，`wire.summary: false`（不进会话列表摘要）。
-- Client 半（`client.js`）：在 `conversation.composer.dock` 插槽注册一行，通过 `useProjection('costMeter')` 与 `useProjection('contextPressure')` 读值，样式只用主题 token，文案走 `ctx.locale`。
-- 零运行时依赖，不 import 任何 `@deepseek-ai/*` 包。
+- Host 半（`index.js`）：在 `ctx.sessionProjections` 上注册 `costMeter` 投影，纯函数折叠日志，`stateVersion: 3`，`wire.summary: false`（不进会话列表摘要）。除三个总数外还维护**有界账本**：最近 20 次请求、最多 8 个路由的分账、最近 5 次输出长度、峰/闲时分账——都有上限，因为投影状态要按 JSON 落盘。
+- Client 半（`client.js`）：在 `conversation.composer.dock` 插槽注册一行，通过 `useProjection('costMeter')` 与 `useProjection('contextPressure')` 读值；面板用 `react-dom` 的 portal 挂到 `body`（拿不到时降级为定位在行上方的同级元素），样式只用主题 token，文案走 `ctx.locale`。
+- 零运行时依赖，不 import 任何 `@deepseek-ai/*` 包；`react` / `react-dom` 由宿主提供。
+- 测试：`node --test test/*.test.js`（计价、峰谷、节假日、模型族匹配、价目匹配分级、跨 provider 标记、账本上限、状态校验、客户端渲染与紧凑模式，共 19 个用例）。
 
 ---
 
@@ -104,15 +140,20 @@ A live spend line for the DeepSeek Harness composer: what the **next** request i
 Next ≈¥0.046 · Turn ¥0.0132+ · Session ¥0.2134
 ```
 
-It sits right under the composer card, beside the context-occupancy ring; a trailing `+` means a request is in flight and not billed yet.
+It sits right under the composer card, beside the context-occupancy ring; a trailing `+` means a request is in flight and not billed yet. **Click the line** (or focus it and press Enter / Space) for the detail panel — session total, the four token buckets with the cache-hit rate, a per-model split, the last six requests with their tariff tag, the current tariff with a countdown to the next switch, and any budget you configured.
 
 - **Spent is exact.** A `costMeter` session projection folds only durable events (`turn/start`, `step/start`, `step/end`, `request/context`, `assistant/message`) and prices each request from provider-reported token usage at the tariff in force when that request completed. Integer 1e-8-CNY units, replayable across resume, fork and cold restore.
-- **The estimate is an estimate.** Prompt tokens come from the kernel's `contextPressure` projection, weighted by this session's measured cache-hit rate; expected output uses the observed average once three requests exist, otherwise `estimateOutputTokens`. It is printed with `≈` and two significant digits.
+- **The ledger is bounded.** The state keeps the last 20 requests, at most 8 model keys (the cheapest fold into `*`), the last 5 completion lengths and the peak/valley split — the projection state is persisted as JSON.
+- **The estimate is an estimate.** Prompt tokens come from the kernel's `contextPressure` projection, weighted by this session's measured cache-hit rate; expected output averages the last five completed requests once three samples exist, otherwise `estimateOutputTokens`. It is printed with `≈` and two significant digits.
 - **Granularity is one model request** — usage only exists after a response completes, so the line does not move while tokens stream.
 - **Session scope** is this session's own model requests; subagents keep their own logs and are not included.
-- **Tariff:** CNY per million tokens, `[off-peak, peak]`. Peak is Beijing-time weekday 09:00–12:00 and 14:00–18:00; weekends and China public holidays stay off-peak. Off-peak `/` peak: v4-pro cache hit 0.15/0.3, miss 4.5/9, output 13.5/27; v4-flash and others 0.02/0.04, 1/2, 4/8. Route ids with build or point suffixes (`deepseek-v4.1-flash-1017`, `deepseek-v4.1-pro-…`) resolve by their `flash` / `pro` family keyword, longest match first. Prices, currency, peak windows and the assumed output length are configurable in `cordis.patch.yml`; the built-in holiday table covers 2026.
+- **Tariff:** CNY per million tokens, `[off-peak, peak]`. Peak is Beijing-time weekday 09:00–12:00 and 14:00–18:00; weekends and China public holidays stay off-peak. Off-peak `/` peak: v4-pro cache hit 0.15/0.3, miss 4.5/9, output 13.5/27; v4-flash and others 0.02/0.04, 1/2, 4/8.
+- **It adapts to what is installed instead of guessing silently.** A route id resolves to `exact`, `known` (a longer key inside the id) or `family` (the `flash` / `pro` tier keyword); anything else falls back to the default tier and the panel says so in words. A route whose provider is not the tariff's provider (config `provider`, default `deepseek`) is flagged as a route the built-in tariff may not describe. Everything is decided locally: no network, and no reading of other plugins' configuration or storage.
+- **Narrow windows compact themselves** below 760 px (`display.autoCompact: false` turns that off). Prices, currency, peak windows, the assumed output length, `mode` (`full` / `compact`), `hideEstimate`, `minSessionCost` and `budget: { turn, session }` are configurable in `cordis.patch.yml`; the built-in holiday table covers 2026.
 
-Install from the plugin market (search **Cost gauge**), from the release tarball (npm publishing is pending), or point **Settings → Plugins → Add plugin** at this directory. No build step and no runtime dependencies. Refresh the page after installing.
+Install from the plugin market (search **Cost gauge**), from the release tarball (npm publishing is pending), or point **Settings → Plugins → Add plugin** at this directory. No build step and no runtime dependencies. Refresh the page after installing; the host half loads on restart.
+
+Tests run without extra dependencies: `node --test test/*.test.js`.
 
 ## License
 

@@ -1,6 +1,7 @@
 # dsh-cost-gauge —— 在输入框下方实时显示额度花费。
 #
-# 价格、币种、峰谷时段都可用 config 覆盖（CNY / 百万 token，[闲时价, 高峰价]）：
+# 价格、币种、峰谷时段、显示方式和预算都可用 config 覆盖（CNY / 百万 token，
+# [闲时价, 高峰价]）：
 #
 #   - insert:
 #       - id: cost-gauge
@@ -14,6 +15,12 @@
 #           peakHours: [[9, 12], [14, 18]]
 #           weekendValley: true
 #           holidays: ['2026-10-01']
+#           mode: full            # full | compact
+#           hideEstimate: false   # 只保留本轮与会话
+#           minSessionCost: 0     # 低于这个花费不显示整行
+#           autoCompact: true     # 窄屏（<760px）自动切紧凑行
+#           provider: deepseek    # 内置价目描述的 provider，用于标识异物路由
+#           budget: { turn: 0.5, session: 5 }
 - insert:
     - id: cost-gauge
       name: dsh-cost-gauge
