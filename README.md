@@ -80,6 +80,7 @@ DeepSeek 的 API 是**峰谷定价**（北京时间工作日 9–12、14–18 �
 ## 安装
 
 1. **插件市场**（[dsh-market](https://github.com/dsh-market/dsh-market) / DSH 自带「插件 → 发现」）：搜索 **Cost gauge**（或 `dsh-cost-gauge`），一键安装。
+   已收录于 [awesome-dsh-plugin 精选目录](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/22472)（PR 已合并）。
 2. **npm**：`dsh-cost-gauge`（包已就绪，尚未发布到 npm 公共源；上线前请用下面的预打包）。
 3. **预构建包**：直接装[最新 Release](https://github.com/Rolandsensei/dsh-cost-gauge/releases/latest/download/dsh-cost-gauge.tgz) 里的 `dsh-cost-gauge.tgz`。
 4. **手动**：把本仓库克隆到本地，在 **设置 → 插件 → 添加插件** 选择该目录；或让 agent 用 `plugin_manager` 的 `install_bundle` 指向该绝对目录。

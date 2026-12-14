@@ -1,6 +1,6 @@
 {
   "name": "dsh-cost-gauge",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Live credit spend under the composer: estimated cost of the next request plus what the current turn and session already spent. · 输入框下方的实时花费条：下次请求预计花多少，本轮和本会话已经花了多少。",
   "type": "module",
   "exports": {

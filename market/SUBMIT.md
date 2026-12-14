@@ -1,56 +1,56 @@
-# 上架到 DSH 插件市场 · Submitting to the DSH plugin market
+# 上架记录 · DSH plugin market
+
+## 状态：已上架 ✅
+
+| 项 | 值 |
+| --- | --- |
+| PR | [awesome-dsh-plugin#22472](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/22472) |
+| 合并时间 | 2026-12-15 00:23（北京时间） |
+| 合并提交 | `1cad143d7c04cb8b6d13e20600c6b372dfb221b9` |
+| 上游条目 | `data/plugins/Rolandsensei__dsh-cost-gauge.yml`（blob `7f3e4a31…`，与 `market/Rolandsensei__dsh-cost-gauge.yml` 一字不差） |
+| 分类 | `usage` |
 
 市场列表来自精选仓库 [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)，
-`dsh-market` 与 [awesome-dsh-plugin.com](https://awesome-dsh-plugin.com) 都按它收录。上架 = 往那个仓库提一个 PR，**只加一个文件**。
+[dsh-market](https://github.com/dsh-market/dsh-market) 与 [awesome-dsh-plugin.com](https://awesome-dsh-plugin.com) 都按它收录。
+上架 = 往那个仓库提一个 PR，只加一个文件。
 
-## 1. 提 PR（唯一需要人工的一步）
+## 收录范围（重要）
 
-1. Fork [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)。
-2. 把本目录的 `Rolandsensei__dsh-cost-gauge.yml` 放到 `data/plugins/Rolandsensei__dsh-cost-gauge.yml`
-   （文件名必须是 `<owner>__<repo>.yml`，路径是 `data/plugins/`）。
-3. 提 PR，正文用下面的模板。
+| 渠道 | 是否收录本插件 | 说明 |
+| --- | --- | --- |
+| dsh-market（第三方市场应用）读 `plugins.json` | ✅ | 完整目录，按 `owner/repo` 索引 |
+| 目录站 awesome-dsh-plugin.com | ✅ | 同上 |
+| DSH 自带「插件 → 发现 → 索引源」format-1 索引 | ⬜ **要等 npm 发布** | 生成器 `scripts/build-index.mjs` 明确跳过「没有 npm 包」的条目 |
 
-> ⚠️ 该仓库要求**仓库创建满 1 天**才会合并，所以仓库刚建好时 PR 会被挂住，第二天再提（或提了等）。
+## 名字冲突
 
-### PR 正文模板
+目录里另有一个同名插件 [wjingshan/dsh-cost-gauge](https://github.com/wjingshan/dsh-cost-gauge)
+（2026-08-19 建，悬浮挂件 + 余额显示 + 余额过低闪红报警）。两者功能不重叠：
+本插件是输入框下方一行、按会话日志精确计价、**不联网、不读任何凭证**，也没有余额功能。
+目录按 `owner/repo` 索引，所以两个独立存在，靠 owner 区分。
 
-```markdown
-- [x] I added one file at `data/plugins/Rolandsensei__dsh-cost-gauge.yml`
-- [x] My repo's `package.json` declares `dsh.bundle`
-- [x] My repo is at least 1 day old
-- [x] `category` is `usage`
-- [x] Description states what the plugin does
-- [x] My repo has the `dsh-plugin` topic
+**决定：不改名。** 改名的代价是新仓库 + 新条目 + 新 PR + 删除旧条目的 PR，而描述已经能区分；
+为了"加一句区分"再提一个 PR 只会给维护者添噪音。
 
-### What it does
+## 以后要改条目怎么办
 
-Adds a live spend line under the message composer in DeepSeek Harness: the next request's
-estimated cost, the current turn's spend, and the session total, priced in CNY with the
-DeepSeek peak/off-peak tariff.
+条目文件就是全部投稿内容，改它需要再提一个 PR：
 
-Cost is folded from provider-reported token usage in the durable session log, so completed
-requests are exact and replay identically after resume or fork. The plugin makes no network
-requests and reads no credentials. Granularity is one model request; the session figure covers
-that session's own requests only.
+1. Fork（或用已有的 `Rolandsensei/awesome-dsh-plugin`）。
+2. 编辑 `data/plugins/Rolandsensei__dsh-cost-gauge.yml`。
+3. 提 PR，正文说明改了什么。
 
-Zero runtime dependencies, no build step.
+> 截图不用改条目：在仓库根放 `screenshots.json`（列出图片路径）即可，市场会自动读取，以后换图也不必再提 PR。
+
+> 该仓库要求**目标仓库创建满 1 天**才会合并；年龄检查会在 CI 里自动重跑，不需要关掉重开 PR。
+
+## npm（未完成）
+
+登录 npm 后（需要一次真人注册，注册页对共享/机房 IP 有机器人拦截）：
+
+```bash
+npm login                       # 或 npm login --auth-type=legacy
+npm publish --access public     # 包名 dsh-cost-gauge（发布前确认仍为空）
 ```
 
-## 2. 仓库要求自查
-
-| 要求 | 状态 |
-| --- | --- |
-| `package.json` 声明 `dsh.bundle` | ✅ `cordis.patch.yml` |
-| 仓库话题 `dsh-plugin` | ⬜ 建仓后在仓库首页 About 里加 |
-| 仓库满 1 天 | ⬜ 建仓当天不算 |
-| `category` 合法 | ✅ `usage` |
-| 描述只讲功能 | ✅ 见 yml |
-| 截图（可选） | ⬜ 仓库根放 `screenshots.json` 列图片路径即可，不必再提 PR |
-| npm 发布（可选） | ⬜ 需 npm 账号；不发布也能从 GitHub 装 |
-
-## 3. 装法（用户侧）
-
-- 市场里搜 **Cost meter** / `dsh-cost-gauge`；
-- 或在 DSH 里让 agent 用 `plugin_manager` 的 `install_bundle` 指向
-  `git+https://github.com/Rolandsensei/dsh-cost-gauge.git`；
-- 或克隆到本地后 **设置 → 插件 → 添加插件** 选目录。
+发布完成后：DSH 自带的 Discover 索引就会收录（见上表），另可给包加 npm 徽章。

@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.2.1 — 2026-12-15
+
+已收录进 awesome-dsh-plugin 精选目录；补两道界面契约守卫。
+
+### 上架
+
+- [awesome-dsh-plugin#22472](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/22472) 已合并
+  （2026-12-15 00:23），条目 `data/plugins/Rolandsensei__dsh-cost-gauge.yml` 与原文件一字不差。
+  [dsh-market](https://github.com/dsh-market/dsh-market) 与目录站即刻可搜到；DSH 自带的 Discover
+  format-1 索引只收录有 npm 包的条目，所以还要等 npm 发布（见 `market/SUBMIT.md`）。
+- 目录里另有一个同名插件（`wjingshan/dsh-cost-gauge`，悬浮挂件 + 余额报警），功能不重叠，
+  按 `owner/repo` 独立索引；**决定不改名**，理由写在 `market/SUBMIT.md`。
+
+### 测试
+
+- 新增 `test/ui-contract.test.js` 三道守卫：中英字典键集合一致；组件在 13 种状态（全量/紧凑/零花费/默认价/异物路由/无路由/超预算/空账本/零命中率/三种倒计时分支…）下请求的每个界面字符串都在字典里，且断言确实请求了足够多的键（防止空跑通过）；每条 `var(--dsw-*)` 都必须带兜底色，除非是三个核心 label token。
+- 清理三个未被引用的字典键（`panelHint` / `nextPeak` / `nextValley`）。
+
 ## 1.2.0 — 2026-12-15
 
 自适应：价目匹配分级、路由 provider 感知、窄屏自动紧凑。
